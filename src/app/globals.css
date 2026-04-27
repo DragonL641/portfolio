@@ -21,10 +21,10 @@
   --color-gray-dark: #001C55;
   --color-card-shadow: #d9dbdf;
 
-  --font-heading: "Poppins", sans-serif;
-  --font-body: "Inter", sans-serif;
-  --font-caption: "Geist", sans-serif;
-  --font-signature: "Caveat", cursive;
+  --font-heading: "Poppins", "Noto Sans SC", sans-serif;
+  --font-body: "Inter", "Noto Sans SC", sans-serif;
+  --font-caption: "Geist", "Noto Sans SC", sans-serif;
+  --font-signature: "Caveat", "Noto Sans SC", cursive;
 }
 
 html {

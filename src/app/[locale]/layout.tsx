@@ -33,7 +33,7 @@ const geist = localFont({
 });
 
 const notoSansSC = Noto_Sans_SC({
-  subsets: ["chinese-simplified"],
+  weight: "400",
   variable: "--font-zh",
   display: "swap",
 });
