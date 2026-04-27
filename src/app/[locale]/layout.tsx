@@ -33,7 +33,6 @@ const geist = localFont({
 });
 
 const notoSansSC = Noto_Sans_SC({
-  weight: "400",
   variable: "--font-zh",
   display: "swap",
 });
