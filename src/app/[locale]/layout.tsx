@@ -2,7 +2,7 @@ import { NextIntlClientProvider } from "next-intl";
 import { getMessages, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
 import { routing } from "@/i18n/routing";
-import { Poppins, Inter, Caveat } from "next/font/google";
+import { Poppins, Inter, Caveat, Noto_Sans_SC } from "next/font/google";
 import localFont from "next/font/local";
 import "../globals.css";
 
@@ -32,6 +32,12 @@ const geist = localFont({
   display: "swap",
 });
 
+const notoSansSC = Noto_Sans_SC({
+  subsets: ["chinese-simplified"],
+  variable: "--font-zh",
+  display: "swap",
+});
+
 export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));
 }
@@ -55,7 +61,7 @@ export default async function LocaleLayout({
   return (
     <html
       lang={locale}
-      className={`${poppins.variable} ${inter.variable} ${geist.variable} ${caveat.variable} antialiased`}
+      className={`${poppins.variable} ${inter.variable} ${geist.variable} ${caveat.variable} ${notoSansSC.variable} antialiased`}
     >
       <body className="flex min-h-screen flex-col bg-background font-body text-text">
         <NextIntlClientProvider messages={messages}>
