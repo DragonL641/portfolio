@@ -1,0 +1,170 @@
+{
+  "metadata": {
+    "title": "Personal Resume",
+    "description": "Full-stack developer personal resume website"
+  },
+  "tabs": {
+    "about": "About",
+    "experience": "Experience",
+    "skills": "Skills",
+    "projects": "Projects",
+    "education": "Education"
+  },
+  "hero": {
+    "greeting": "Hi all, I am",
+    "name": "John Doe",
+    "role": "Full-Stack Developer",
+    "subtitle": "A passionate full-stack developer with 5+ years of experience in building scalable web applications.",
+    "resumeLink": "/resume.pdf",
+    "resumeLabel": "Download Resume"
+  },
+  "about": {
+    "eyebrow": "About Me",
+    "title": "About",
+    "titleLine2": "Me",
+    "bioParagraphs": [
+      "A passionate full-stack developer with 5+ years of experience in building scalable web applications. Specialized in React, Node.js, and cloud technologies.",
+      "Dedicated to creating elegant solutions that bridge the gap between design and technology."
+    ],
+    "contact": {
+      "email": { "label": "EMAIL", "value": "john@example.com" },
+      "phone": { "label": "PHONE", "value": "+86 138-0000-0000" },
+      "location": { "label": "LOCATION", "value": "Beijing, China" }
+    },
+    "interests": [
+      { "name": "Hiking", "icon": "lucide:mountain" },
+      { "name": "Cooking", "icon": "lucide:chef-hat" },
+      { "name": "Photography", "icon": "lucide:camera" },
+      { "name": "Reading", "icon": "lucide:book-open" }
+    ]
+  },
+  "experience": {
+    "title": "Experience",
+    "sections": [
+      {
+        "title": "Work",
+        "items": [
+          {
+            "company": "ByteDance",
+            "role": "Senior Developer · Full-Stack",
+            "period": "2022 — Present",
+            "location": "Beijing",
+            "description": "Led the development of a microservices platform serving 10M+ users. Designed and implemented RESTful APIs, optimized database queries, and mentored junior developers.",
+            "logo": "/images/company/bytedance.png"
+          },
+          {
+            "company": "Alibaba Group",
+            "role": "Software Engineer · Backend",
+            "period": "2020 — 2022",
+            "location": "Hangzhou",
+            "description": "Developed and maintained high-traffic e-commerce services. Implemented caching strategies that reduced response times by 40%. Collaborated with cross-functional teams.",
+            "logo": "/images/company/alibaba.png"
+          }
+        ]
+      }
+    ]
+  },
+  "skills": {
+    "title": "Skills",
+    "techSkills": [
+      {
+        "title": "Frontend",
+        "items": [
+          { "name": "React / Next.js", "icon": "logos:react" },
+          { "name": "TypeScript", "icon": "logos:typescript-icon" },
+          { "name": "CSS / Tailwind", "icon": "logos:tailwindcss-icon" },
+          { "name": "Vue.js", "icon": "logos:vue" }
+        ]
+      },
+      {
+        "title": "Backend",
+        "items": [
+          { "name": "Node.js / Express", "icon": "logos:nodejs-icon" },
+          { "name": "Python / Django", "icon": "logos:python" },
+          { "name": "PostgreSQL / MongoDB", "icon": "logos:postgresql" }
+        ]
+      },
+      {
+        "title": "Tools & DevOps",
+        "items": [
+          { "name": "Docker / Kubernetes", "icon": "logos:docker-icon" },
+          { "name": "AWS / GCP", "icon": "logos:aws" },
+          { "name": "Git / CI/CD", "icon": "logos:git-icon" }
+        ]
+      }
+    ],
+    "languages": [
+      { "name": "English", "level": "Fluent" },
+      { "name": "Mandarin", "level": "Native" },
+      { "name": "Japanese", "level": "N2" }
+    ],
+    "certifications": {
+      "title": "Certifications",
+      "items": [
+        { "name": "AWS Solutions Architect", "org": "Amazon Web Services", "year": "2023", "logo": "/images/certs/aws.png" },
+        { "name": "Google Cloud Professional", "org": "Google Cloud", "year": "2022", "logo": "/images/certs/gcp.png" },
+        { "name": "Certified Kubernetes Admin", "org": "CNCF", "year": "2023", "logo": "/images/certs/k8s.png" }
+      ]
+    }
+  },
+  "projects": {
+    "title": "Projects",
+    "items": [
+      {
+        "title": "E-Commerce Platform",
+        "description": "A full-featured online shopping platform with real-time inventory management, payment processing, and analytics dashboard.",
+        "tags": ["React", "Node.js", "MongoDB"],
+        "image": "/images/project-ecommerce.jpg",
+        "link": "#"
+      },
+      {
+        "title": "Task Management System",
+        "description": "Real-time collaborative task management with Kanban boards, team analytics, and automated workflow triggers.",
+        "tags": ["Vue.js", "Firebase", "Tailwind"],
+        "image": "/images/project-task.jpg",
+        "link": "#"
+      },
+      {
+        "title": "AI Chat Assistant",
+        "description": "An intelligent chatbot powered by LLM with context-aware responses and multi-turn conversations.",
+        "tags": ["Python", "OpenAI", "FastAPI"],
+        "image": "/images/project-ai-chat.jpg",
+        "link": "#"
+      }
+    ]
+  },
+  "education": {
+    "title": "Education",
+    "degrees": [
+      {
+        "university": "Tsinghua University",
+        "major": "Master of Computer Science",
+        "period": "2020 — 2024",
+        "courses": "Major courses: Machine Learning, Distributed Systems, Cloud Computing, Software Architecture",
+        "honor": "Outstanding Graduate Award",
+        "logo": "/images/university/tsinghua.png"
+      },
+      {
+        "university": "Peking University",
+        "major": "Bachelor of Software Engineering",
+        "period": "2016 — 2020",
+        "courses": "Major courses: Data Structures, Algorithms, Operating Systems, Database Systems, Computer Networks",
+        "honor": "First-class Scholarship",
+        "logo": "/images/university/pku.png"
+      }
+    ]
+  },
+  "socialLinks": [
+    { "name": "GitHub", "url": "https://github.com", "icon": "lucide:github" },
+    { "name": "LinkedIn", "url": "https://linkedin.com", "icon": "lucide:linkedin" },
+    { "name": "Twitter", "url": "https://twitter.com", "icon": "lucide:twitter" },
+    { "name": "Email", "url": "mailto:john@example.com", "icon": "lucide:mail" }
+  ],
+  "footer": {
+    "copyright": "© 2024 John Doe. All rights reserved."
+  },
+  "languageSwitcher": {
+    "zh": "中文",
+    "en": "EN"
+  }
+}

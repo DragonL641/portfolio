@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+@theme inline {
+  /* blueTheme from masterPortfolio */
+  --color-background: #EDF9FE;
+  --color-background-alt: #D4F0FC;
+  --color-text: #001C55;
+  --color-text-light: #868e96;
+  --color-text-inverse: #FFFFFF;
+  --color-primary: #0E6BA8;
+  --color-primary-dark: #00072D;
+  --color-primary-light: #A6E1FA;
+  --color-accent: #A6E1FA;
+  --color-accent-dim: #0E6BA8;
+  --color-highlight: #A6E1FA;
+  --color-border: #d9dbdf;
+  --color-border-subtle: #d9dbdf;
+  --color-surface-primary: #EDF9FE;
+  --color-surface-inverse: #00072D;
+  --color-gray: #868e96;
+  --color-gray-dark: #001C55;
+  --color-card-shadow: #d9dbdf;
+
+  --font-heading: "Poppins", sans-serif;
+  --font-body: "Inter", sans-serif;
+  --font-caption: "Geist", sans-serif;
+  --font-signature: "Caveat", cursive;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  overflow-x: clip;
+}
+
+body {
+  margin: 0;
+  background: var(--color-background);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  font-size: 19px;
+  line-height: 23px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+@media (max-width: 1380px) {
+  body {
+    font-size: 16px;
+    line-height: normal;
+  }
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-primary-light) transparent;
+}

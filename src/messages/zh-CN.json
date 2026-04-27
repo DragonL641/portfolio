@@ -1,0 +1,170 @@
+{
+  "metadata": {
+    "title": "个人简历",
+    "description": "全栈开发者个人简历网站"
+  },
+  "tabs": {
+    "about": "关于",
+    "experience": "经历",
+    "skills": "技能",
+    "projects": "项目",
+    "education": "教育"
+  },
+  "hero": {
+    "greeting": "你好，我是",
+    "name": "John Doe",
+    "role": "全栈开发者",
+    "subtitle": "一位充满热情的全栈开发者，拥有5年以上构建可扩展Web应用的丰富经验。",
+    "resumeLink": "/resume.pdf",
+    "resumeLabel": "下载简历"
+  },
+  "about": {
+    "eyebrow": "关于我",
+    "title": "关于",
+    "titleLine2": "我",
+    "bioParagraphs": [
+      "一位充满热情的全栈开发者，拥有5年以上构建可扩展Web应用的丰富经验。专注于React、Node.js和云技术，致力于创造优雅的解决方案。",
+      "致力于在设计与技术之间架起桥梁，用代码解决现实世界的问题。"
+    ],
+    "contact": {
+      "email": { "label": "邮箱", "value": "john@example.com" },
+      "phone": { "label": "电话", "value": "+86 138-0000-0000" },
+      "location": { "label": "地址", "value": "中国，北京" }
+    },
+    "interests": [
+      { "name": "徒步", "icon": "lucide:mountain" },
+      { "name": "烹饪", "icon": "lucide:chef-hat" },
+      { "name": "摄影", "icon": "lucide:camera" },
+      { "name": "阅读", "icon": "lucide:book-open" }
+    ]
+  },
+  "experience": {
+    "title": "工作经历",
+    "sections": [
+      {
+        "title": "工作",
+        "items": [
+          {
+            "company": "字节跳动",
+            "role": "高级开发工程师 · 全栈开发",
+            "period": "2022 — 至今",
+            "location": "北京",
+            "description": "领导开发了服务千万级用户的微服务平台。设计并实现了RESTful API，优化了数据库查询性能，并指导初级开发者成长。",
+            "logo": "/images/company/bytedance.png"
+          },
+          {
+            "company": "阿里巴巴集团",
+            "role": "软件工程师 · 后端开发",
+            "period": "2020 — 2022",
+            "location": "杭州",
+            "description": "开发和维护高流量电商服务。实施缓存策略，将响应时间降低了40%。与跨职能团队紧密协作，交付多个核心功能。",
+            "logo": "/images/company/alibaba.png"
+          }
+        ]
+      }
+    ]
+  },
+  "skills": {
+    "title": "技能",
+    "techSkills": [
+      {
+        "title": "前端",
+        "items": [
+          { "name": "React / Next.js", "icon": "logos:react" },
+          { "name": "TypeScript", "icon": "logos:typescript-icon" },
+          { "name": "CSS / Tailwind", "icon": "logos:tailwindcss-icon" },
+          { "name": "Vue.js", "icon": "logos:vue" }
+        ]
+      },
+      {
+        "title": "后端",
+        "items": [
+          { "name": "Node.js / Express", "icon": "logos:nodejs-icon" },
+          { "name": "Python / Django", "icon": "logos:python" },
+          { "name": "PostgreSQL / MongoDB", "icon": "logos:postgresql" }
+        ]
+      },
+      {
+        "title": "工具与DevOps",
+        "items": [
+          { "name": "Docker / Kubernetes", "icon": "logos:docker-icon" },
+          { "name": "AWS / GCP", "icon": "logos:aws" },
+          { "name": "Git / CI/CD", "icon": "logos:git-icon" }
+        ]
+      }
+    ],
+    "languages": [
+      { "name": "英语", "level": "Fluent" },
+      { "name": "中文", "level": "Native" },
+      { "name": "日语", "level": "N2" }
+    ],
+    "certifications": {
+      "title": "专业认证",
+      "items": [
+        { "name": "AWS解决方案架构师", "org": "Amazon Web Services", "year": "2023", "logo": "/images/certs/aws.png" },
+        { "name": "Google Cloud专业人士", "org": "Google Cloud", "year": "2022", "logo": "/images/certs/gcp.png" },
+        { "name": "Kubernetes管理员认证", "org": "CNCF", "year": "2023", "logo": "/images/certs/k8s.png" }
+      ]
+    }
+  },
+  "projects": {
+    "title": "项目",
+    "items": [
+      {
+        "title": "电商平台",
+        "description": "一个功能完整的在线购物平台，支持实时库存管理、支付处理和数据分析仪表盘。",
+        "tags": ["React", "Node.js", "MongoDB"],
+        "image": "/images/project-ecommerce.jpg",
+        "link": "#"
+      },
+      {
+        "title": "任务管理系统",
+        "description": "实时协作任务管理工具，支持看板视图、团队分析和自动化工作流触发器。",
+        "tags": ["Vue.js", "Firebase", "Tailwind"],
+        "image": "/images/project-task.jpg",
+        "link": "#"
+      },
+      {
+        "title": "AI聊天助手",
+        "description": "基于大语言模型的智能聊天机器人，支持上下文感知和多轮对话。",
+        "tags": ["Python", "OpenAI", "FastAPI"],
+        "image": "/images/project-ai-chat.jpg",
+        "link": "#"
+      }
+    ]
+  },
+  "education": {
+    "title": "教育经历",
+    "degrees": [
+      {
+        "university": "清华大学",
+        "major": "计算机科学与技术（硕士）",
+        "period": "2020 — 2024",
+        "courses": "主修课程：机器学习、分布式系统、云计算、软件架构",
+        "honor": "优秀毕业生",
+        "logo": "/images/university/tsinghua.png"
+      },
+      {
+        "university": "北京大学",
+        "major": "软件工程（学士）",
+        "period": "2016 — 2020",
+        "courses": "主修课程：数据结构、算法、操作系统、数据库系统、计算机网络",
+        "honor": "一等奖学金",
+        "logo": "/images/university/pku.png"
+      }
+    ]
+  },
+  "socialLinks": [
+    { "name": "GitHub", "url": "https://github.com", "icon": "lucide:github" },
+    { "name": "LinkedIn", "url": "https://linkedin.com", "icon": "lucide:linkedin" },
+    { "name": "Twitter", "url": "https://twitter.com", "icon": "lucide:twitter" },
+    { "name": "Email", "url": "mailto:john@example.com", "icon": "lucide:mail" }
+  ],
+  "footer": {
+    "copyright": "© 2024 John Doe. All rights reserved."
+  },
+  "languageSwitcher": {
+    "zh": "中文",
+    "en": "EN"
+  }
+}

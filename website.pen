@@ -1,0 +1,2007 @@
+{
+  "version": "2.10",
+  "children": [
+    {
+      "type": "frame",
+      "id": "8gqFi",
+      "x": 0,
+      "y": 0,
+      "name": "Portfolio - Single Page",
+      "width": 1440,
+      "fill": "$bg-primary",
+      "layout": "vertical",
+      "children": [
+        {
+          "type": "frame",
+          "id": "ApBoS",
+          "name": "Hero Section",
+          "width": "fill_container",
+          "height": 420,
+          "fill": "$dark",
+          "layout": "vertical",
+          "gap": 20,
+          "padding": [
+            60,
+            80
+          ],
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "ellipse",
+              "id": "fOjHP",
+              "name": "avatar",
+              "fill": "$accent",
+              "width": 100,
+              "height": 100
+            },
+            {
+              "type": "text",
+              "id": "dwv0x",
+              "name": "nameTxt",
+              "fill": "$text-inverse",
+              "content": "John Doe",
+              "fontFamily": "Inter",
+              "fontSize": 42,
+              "fontWeight": "700"
+            },
+            {
+              "type": "text",
+              "id": "D3hgo",
+              "name": "roleTxt",
+              "fill": "$accent-light",
+              "content": "Full-Stack Developer",
+              "fontFamily": "Inter",
+              "fontSize": 20
+            },
+            {
+              "type": "frame",
+              "id": "Argpw",
+              "name": "socialRow",
+              "gap": 12,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "rX9nD",
+                  "name": "gh",
+                  "fill": "$accent",
+                  "cornerRadius": 4,
+                  "padding": [
+                    8,
+                    16
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "oUBo4",
+                      "name": "ghTxt",
+                      "fill": "$text-inverse",
+                      "content": "GitHub",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "3hE6r",
+                  "name": "li",
+                  "fill": "$accent",
+                  "cornerRadius": 4,
+                  "padding": [
+                    8,
+                    16
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "9hWRv",
+                      "name": "liTxt",
+                      "fill": "$text-inverse",
+                      "content": "LinkedIn",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "YRuMC",
+                  "name": "em",
+                  "fill": "$accent",
+                  "cornerRadius": 4,
+                  "padding": [
+                    8,
+                    16
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "E3dFu",
+                      "name": "emTxt",
+                      "fill": "$text-inverse",
+                      "content": "Email",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "G1eiq",
+              "name": "dlBtn",
+              "fill": "$accent",
+              "cornerRadius": 4,
+              "padding": [
+                10,
+                24
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "ugdcy",
+                  "name": "dlTxt",
+                  "fill": "$text-inverse",
+                  "content": "Download Resume",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "600"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "Szjba",
+          "name": "Tab Navigation",
+          "width": "fill_container",
+          "height": 56,
+          "fill": "$bg-card",
+          "gap": 40,
+          "padding": [
+            0,
+            80
+          ],
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "lNvFT",
+              "name": "tab1",
+              "cornerRadius": 4,
+              "padding": [
+                16,
+                24
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "8C2ib",
+                  "name": "t1",
+                  "fill": "$tab-active",
+                  "content": "About",
+                  "fontFamily": "Inter",
+                  "fontSize": 15,
+                  "fontWeight": "600"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "HEUf8",
+              "name": "tab2",
+              "cornerRadius": 4,
+              "padding": [
+                16,
+                24
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "UHC5P",
+                  "name": "t2",
+                  "fill": "$tab-inactive",
+                  "content": "Experience",
+                  "fontFamily": "Inter",
+                  "fontSize": 15
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "oggMR",
+              "name": "tab3",
+              "cornerRadius": 4,
+              "padding": [
+                16,
+                24
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "Qmz31",
+                  "name": "t3",
+                  "fill": "$tab-inactive",
+                  "content": "Skills",
+                  "fontFamily": "Inter",
+                  "fontSize": 15
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "bLG0G",
+              "name": "tab4",
+              "cornerRadius": 4,
+              "padding": [
+                16,
+                24
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "rPoIn",
+                  "name": "t4",
+                  "fill": "$tab-inactive",
+                  "content": "Projects",
+                  "fontFamily": "Inter",
+                  "fontSize": 15
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "sgoeW",
+              "name": "tab5",
+              "cornerRadius": 4,
+              "padding": [
+                16,
+                24
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "Y0xvP",
+                  "name": "t5",
+                  "fill": "$tab-inactive",
+                  "content": "Education",
+                  "fontFamily": "Inter",
+                  "fontSize": 15
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "JfSeI",
+          "name": "Content Area",
+          "width": "fill_container",
+          "fill": "$bg-primary",
+          "layout": "vertical",
+          "gap": 32,
+          "padding": [
+            48,
+            120
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "6Bd0K",
+              "name": "About Section",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 20,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "24GvL",
+                  "name": "aboutEyebrow",
+                  "fill": "$accent",
+                  "content": "+ ABOUT ME",
+                  "fontFamily": "Geist",
+                  "fontSize": 13,
+                  "fontWeight": "600",
+                  "letterSpacing": 1.5
+                },
+                {
+                  "type": "text",
+                  "id": "gH5rC",
+                  "name": "aboutTitle",
+                  "fill": "$text-primary",
+                  "content": "About Me",
+                  "fontFamily": "Inter",
+                  "fontSize": 32,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "frame",
+                  "id": "5z7N7",
+                  "name": "bioBlock",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 12,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "TFD4g",
+                      "name": "bio1",
+                      "fill": "$text-secondary",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "A passionate full-stack developer with 5+ years of experience in building scalable web applications. Specialized in React, Node.js, and cloud technologies.",
+                      "lineHeight": 1.6,
+                      "fontFamily": "Inter",
+                      "fontSize": 16
+                    },
+                    {
+                      "type": "text",
+                      "id": "5pZ2u",
+                      "name": "bio2",
+                      "fill": "$text-secondary",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Dedicated to creating elegant solutions that bridge the gap between design and technology.",
+                      "lineHeight": 1.6,
+                      "fontFamily": "Inter",
+                      "fontSize": 16
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "b0FgW",
+                  "name": "Contact Info",
+                  "width": "fill_container",
+                  "gap": 40,
+                  "padding": [
+                    24,
+                    0,
+                    0,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "sJq9i",
+                      "name": "contactLabel",
+                      "fill": "$accent",
+                      "content": "+ CONTACT",
+                      "fontFamily": "Geist",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "letterSpacing": 1.5
+                    },
+                    {
+                      "type": "frame",
+                      "id": "BCUd4",
+                      "name": "contactItems",
+                      "gap": 32,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "R4j7o",
+                          "name": "cEmail",
+                          "layout": "vertical",
+                          "gap": 4,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "vrfMv",
+                              "name": "cEmailLabel",
+                              "fill": "$text-primary",
+                              "content": "Email",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "J7JS3",
+                              "name": "cEmailVal",
+                              "fill": "$text-secondary",
+                              "content": "john@example.com",
+                              "fontFamily": "Inter",
+                              "fontSize": 14,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "b1Sf7",
+                          "name": "cPhone",
+                          "layout": "vertical",
+                          "gap": 4,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "0vu84",
+                              "name": "cPhoneLabel",
+                              "fill": "$text-primary",
+                              "content": "Phone",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "1ptbo",
+                              "name": "cPhoneVal",
+                              "fill": "$text-secondary",
+                              "content": "+86 138-0000-0000",
+                              "fontFamily": "Inter",
+                              "fontSize": 14,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "Y1qCb",
+                          "name": "cLoc",
+                          "layout": "vertical",
+                          "gap": 4,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "nZoRl",
+                              "name": "cLocLabel",
+                              "fill": "$text-primary",
+                              "content": "Location",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "pJRAL",
+                              "name": "cLocVal",
+                              "fill": "$text-secondary",
+                              "content": "Beijing, China",
+                              "fontFamily": "Inter",
+                              "fontSize": 14,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "5RKrX",
+                  "name": "Interests",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": [
+                    24,
+                    0,
+                    0,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "ooQft",
+                      "name": "intLabel",
+                      "fill": "$accent",
+                      "content": "+ INTERESTS",
+                      "fontFamily": "Geist",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "letterSpacing": 1.5
+                    },
+                    {
+                      "type": "frame",
+                      "id": "3JRbv",
+                      "name": "intRow",
+                      "gap": 12,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "BHeTi",
+                          "name": "int1",
+                          "fill": "$bg-card",
+                          "cornerRadius": 4,
+                          "stroke": {
+                            "thickness": 1,
+                            "fill": "$border"
+                          },
+                          "padding": [
+                            8,
+                            16
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "B3MLy",
+                              "name": "int1Txt",
+                              "fill": "$text-primary",
+                              "content": "Hiking",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "nsvWd",
+                          "name": "int2",
+                          "fill": "$bg-card",
+                          "cornerRadius": 4,
+                          "stroke": {
+                            "thickness": 1,
+                            "fill": "$border"
+                          },
+                          "padding": [
+                            8,
+                            16
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "MGArz",
+                              "name": "int2Txt",
+                              "fill": "$text-primary",
+                              "content": "Photography",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "j69hq",
+                          "name": "int3",
+                          "fill": "$bg-card",
+                          "cornerRadius": 4,
+                          "stroke": {
+                            "thickness": 1,
+                            "fill": "$border"
+                          },
+                          "padding": [
+                            8,
+                            16
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "D9xNC",
+                              "name": "int3Txt",
+                              "fill": "$text-primary",
+                              "content": "Reading",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "ikyA1",
+                          "name": "int4",
+                          "fill": "$bg-card",
+                          "cornerRadius": 4,
+                          "stroke": {
+                            "thickness": 1,
+                            "fill": "$border"
+                          },
+                          "padding": [
+                            8,
+                            16
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "837vz",
+                              "name": "int4Txt",
+                              "fill": "$text-primary",
+                              "content": "Cooking",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "stYXd",
+              "name": "Experience Section",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 20,
+              "padding": [
+                32,
+                0,
+                0,
+                0
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "BW3Sn",
+                  "name": "expEyebrow",
+                  "fill": "$accent",
+                  "content": "+ EXPERIENCE",
+                  "fontFamily": "Geist",
+                  "fontSize": 13,
+                  "fontWeight": "600",
+                  "letterSpacing": 1.5
+                },
+                {
+                  "type": "text",
+                  "id": "KjkUF",
+                  "name": "expTitle",
+                  "fill": "$text-primary",
+                  "content": "Experience",
+                  "fontFamily": "Inter",
+                  "fontSize": 32,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "frame",
+                  "id": "AO2tZ",
+                  "name": "timeline",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 24,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "lK45y",
+                      "name": "exp1",
+                      "width": "fill_container",
+                      "fill": "$bg-card",
+                      "cornerRadius": 8,
+                      "gap": 24,
+                      "padding": 24,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "D95wd",
+                          "name": "exp1Left",
+                          "width": 160,
+                          "layout": "vertical",
+                          "gap": 4,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "GMlse",
+                              "name": "exp1Period",
+                              "fill": "$accent",
+                              "content": "2022 — Present",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "WP2jQ",
+                          "name": "exp1Right",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 8,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "kb0l5",
+                              "name": "exp1Company",
+                              "fill": "$text-primary",
+                              "content": "Senior Developer @ ByteDance",
+                              "fontFamily": "Inter",
+                              "fontSize": 18,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "cNllv",
+                              "name": "exp1Role",
+                              "fill": "$accent",
+                              "content": "Full-Stack Developer",
+                              "fontFamily": "Inter",
+                              "fontSize": 14,
+                              "fontWeight": "500"
+                            },
+                            {
+                              "type": "text",
+                              "id": "TO5Bz",
+                              "name": "exp1Desc",
+                              "fill": "$text-secondary",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "Led the development of a microservices platform serving 10M+ users. Designed and implemented RESTful APIs, optimized database queries, and mentored junior developers.",
+                              "lineHeight": 1.6,
+                              "fontFamily": "Inter",
+                              "fontSize": 14,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "5M72d",
+                      "name": "exp2",
+                      "width": "fill_container",
+                      "fill": "$bg-card",
+                      "cornerRadius": 8,
+                      "gap": 24,
+                      "padding": 24,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "bIVzw",
+                          "name": "exp2Left",
+                          "width": 160,
+                          "layout": "vertical",
+                          "gap": 4,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "fWd6P",
+                              "name": "exp2Period",
+                              "fill": "$accent",
+                              "content": "2020 — 2022",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "oZizF",
+                          "name": "exp2Right",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 8,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "EANF7",
+                              "name": "exp2Company",
+                              "fill": "$text-primary",
+                              "content": "Software Engineer @ Alibaba Group",
+                              "fontFamily": "Inter",
+                              "fontSize": 18,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "Ksoh6",
+                              "name": "exp2Role",
+                              "fill": "$accent",
+                              "content": "Backend Developer",
+                              "fontFamily": "Inter",
+                              "fontSize": 14,
+                              "fontWeight": "500"
+                            },
+                            {
+                              "type": "text",
+                              "id": "lFjtO",
+                              "name": "exp2Desc",
+                              "fill": "$text-secondary",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "Developed and maintained high-traffic e-commerce services. Implemented caching strategies that reduced response times by 40%.",
+                              "lineHeight": 1.6,
+                              "fontFamily": "Inter",
+                              "fontSize": 14,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "kW8u5",
+              "name": "Skills Section",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 20,
+              "padding": [
+                32,
+                0,
+                0,
+                0
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "Y7n1z",
+                  "name": "skEyebrow",
+                  "fill": "$accent",
+                  "content": "+ SKILLS & CERTIFICATIONS",
+                  "fontFamily": "Geist",
+                  "fontSize": 13,
+                  "fontWeight": "600",
+                  "letterSpacing": 1.5
+                },
+                {
+                  "type": "text",
+                  "id": "hIsMY",
+                  "name": "skTitle",
+                  "fill": "$text-primary",
+                  "content": "Skills & Certifications",
+                  "fontFamily": "Inter",
+                  "fontSize": 32,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "frame",
+                  "id": "17uzj",
+                  "name": "skillGrid",
+                  "width": "fill_container",
+                  "gap": 20,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "pMVEl",
+                      "name": "skFront",
+                      "width": "fill_container",
+                      "fill": "$bg-card",
+                      "cornerRadius": 8,
+                      "layout": "vertical",
+                      "gap": 12,
+                      "padding": 20,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "8o3Nb",
+                          "name": "skFrontTitle",
+                          "fill": "$text-primary",
+                          "content": "Frontend",
+                          "fontFamily": "Inter",
+                          "fontSize": 16,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "B8Kxq",
+                          "name": "skF1",
+                          "fill": "$text-secondary",
+                          "content": "React / Next.js",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "j2PVW",
+                          "name": "skF2",
+                          "fill": "$text-secondary",
+                          "content": "TypeScript",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "Ib5Nk",
+                          "name": "skF3",
+                          "fill": "$text-secondary",
+                          "content": "CSS / Tailwind",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "LAtV1",
+                          "name": "skF4",
+                          "fill": "$text-secondary",
+                          "content": "Vue.js",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "y9meH",
+                      "name": "skBack",
+                      "width": "fill_container",
+                      "fill": "$bg-card",
+                      "cornerRadius": 8,
+                      "layout": "vertical",
+                      "gap": 12,
+                      "padding": 20,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "6nUxQ",
+                          "name": "skBackTitle",
+                          "fill": "$text-primary",
+                          "content": "Backend",
+                          "fontFamily": "Inter",
+                          "fontSize": 16,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "BtABI",
+                          "name": "skB1",
+                          "fill": "$text-secondary",
+                          "content": "Node.js / Express",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "IPsgZ",
+                          "name": "skB2",
+                          "fill": "$text-secondary",
+                          "content": "Python / Django",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "KdZrB",
+                          "name": "skB3",
+                          "fill": "$text-secondary",
+                          "content": "PostgreSQL / MongoDB",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "KOQyt",
+                      "name": "skTools",
+                      "width": "fill_container",
+                      "fill": "$bg-card",
+                      "cornerRadius": 8,
+                      "layout": "vertical",
+                      "gap": 12,
+                      "padding": 20,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "CnPoX",
+                          "name": "skToolsTitle",
+                          "fill": "$text-primary",
+                          "content": "Tools & DevOps",
+                          "fontFamily": "Inter",
+                          "fontSize": 16,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "ETwbV",
+                          "name": "skT1",
+                          "fill": "$text-secondary",
+                          "content": "Docker / Kubernetes",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "5IFTz",
+                          "name": "skT2",
+                          "fill": "$text-secondary",
+                          "content": "AWS / GCP",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "F6TUH",
+                          "name": "skT3",
+                          "fill": "$text-secondary",
+                          "content": "Git / CI/CD",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "KoV34",
+                  "name": "langRow",
+                  "width": "fill_container",
+                  "gap": 20,
+                  "padding": [
+                    20,
+                    0,
+                    0,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "iXxgu",
+                      "name": "langLabel",
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "a7KYr",
+                          "name": "langEyebrow",
+                          "fill": "$accent",
+                          "content": "+ LANGUAGES",
+                          "fontFamily": "Geist",
+                          "fontSize": 13,
+                          "fontWeight": "600",
+                          "letterSpacing": 1.5
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Tkt6f",
+                      "name": "langItems",
+                      "gap": 12,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "uLKwf",
+                          "name": "l1",
+                          "fill": "$bg-card",
+                          "cornerRadius": 4,
+                          "stroke": {
+                            "thickness": 1,
+                            "fill": "$border"
+                          },
+                          "padding": [
+                            8,
+                            16
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "KMU2X",
+                              "name": "l1Txt",
+                              "fill": "$text-primary",
+                              "content": "English (Fluent)",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "Gvibb",
+                          "name": "l2",
+                          "fill": "$bg-card",
+                          "cornerRadius": 4,
+                          "stroke": {
+                            "thickness": 1,
+                            "fill": "$border"
+                          },
+                          "padding": [
+                            8,
+                            16
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "fwhWG",
+                              "name": "l2Txt",
+                              "fill": "$text-primary",
+                              "content": "Mandarin (Native)",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "4c32O",
+                          "name": "l3",
+                          "fill": "$bg-card",
+                          "cornerRadius": 4,
+                          "stroke": {
+                            "thickness": 1,
+                            "fill": "$border"
+                          },
+                          "padding": [
+                            8,
+                            16
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "0ARD2",
+                              "name": "l3Txt",
+                              "fill": "$text-primary",
+                              "content": "Japanese (N2)",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "6udtT",
+                  "name": "certBlock",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": [
+                    20,
+                    0,
+                    0,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "6Kp5n",
+                      "name": "certEyebrow",
+                      "fill": "$accent",
+                      "content": "+ CERTIFICATIONS",
+                      "fontFamily": "Geist",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "letterSpacing": 1.5
+                    },
+                    {
+                      "type": "frame",
+                      "id": "DGUWl",
+                      "name": "certRow",
+                      "width": "fill_container",
+                      "gap": 20,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "NeceA",
+                          "name": "cert1",
+                          "width": "fill_container",
+                          "fill": "$bg-card",
+                          "cornerRadius": 8,
+                          "layout": "vertical",
+                          "gap": 4,
+                          "padding": 16,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "qZiz2",
+                              "name": "cert1Name",
+                              "fill": "$text-primary",
+                              "content": "AWS Solutions Architect",
+                              "fontFamily": "Inter",
+                              "fontSize": 14,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "txn8w",
+                              "name": "cert1Org",
+                              "fill": "$text-secondary",
+                              "content": "Amazon Web Services · 2023",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "OaNqm",
+                          "name": "cert2",
+                          "width": "fill_container",
+                          "fill": "$bg-card",
+                          "cornerRadius": 8,
+                          "layout": "vertical",
+                          "gap": 4,
+                          "padding": 16,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "H9sSW",
+                              "name": "cert2Name",
+                              "fill": "$text-primary",
+                              "content": "Google Cloud Professional",
+                              "fontFamily": "Inter",
+                              "fontSize": 14,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "BGHu3",
+                              "name": "cert2Org",
+                              "fill": "$text-secondary",
+                              "content": "Google Cloud · 2022",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "SB9y0",
+                          "name": "cert3",
+                          "width": "fill_container",
+                          "fill": "$bg-card",
+                          "cornerRadius": 8,
+                          "layout": "vertical",
+                          "gap": 4,
+                          "padding": 16,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "Q432k",
+                              "name": "cert3Name",
+                              "fill": "$text-primary",
+                              "content": "Certified Kubernetes Admin",
+                              "fontFamily": "Inter",
+                              "fontSize": 14,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "Wv1FD",
+                              "name": "cert3Org",
+                              "fill": "$text-secondary",
+                              "content": "CNCF · 2023",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "qDzPz",
+              "name": "Projects Section",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 20,
+              "padding": [
+                32,
+                0,
+                0,
+                0
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "D0jgf",
+                  "name": "projEyebrow",
+                  "fill": "$accent",
+                  "content": "+ PROJECTS",
+                  "fontFamily": "Geist",
+                  "fontSize": 13,
+                  "fontWeight": "600",
+                  "letterSpacing": 1.5
+                },
+                {
+                  "type": "text",
+                  "id": "BTntu",
+                  "name": "projTitle",
+                  "fill": "$text-primary",
+                  "content": "Featured Projects",
+                  "fontFamily": "Inter",
+                  "fontSize": 32,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "frame",
+                  "id": "L5Dg5",
+                  "name": "projGrid",
+                  "width": "fill_container",
+                  "gap": 20,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "oInsm",
+                      "name": "proj1",
+                      "width": "fill_container",
+                      "fill": "$bg-card",
+                      "cornerRadius": 8,
+                      "layout": "vertical",
+                      "gap": 12,
+                      "padding": 20,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "uPPVp",
+                          "name": "proj1Title",
+                          "fill": "$text-primary",
+                          "content": "E-Commerce Platform",
+                          "fontFamily": "Inter",
+                          "fontSize": 16,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "NjLvr",
+                          "name": "proj1Desc",
+                          "fill": "$text-secondary",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "A full-featured online shopping platform with real-time inventory management and analytics.",
+                          "lineHeight": 1.5,
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "jkhZc",
+                          "name": "proj1Tags",
+                          "gap": 8,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "3MIzB",
+                              "name": "p1t1",
+                              "fill": "$accent-light",
+                              "cornerRadius": 4,
+                              "padding": [
+                                4,
+                                10
+                              ],
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "HF3N3",
+                                  "name": "p1t1Txt",
+                                  "fill": "$text-primary",
+                                  "content": "React",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 11,
+                                  "fontWeight": "500"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "jpDmm",
+                              "name": "p1t2",
+                              "fill": "$accent-light",
+                              "cornerRadius": 4,
+                              "padding": [
+                                4,
+                                10
+                              ],
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "Uq8Su",
+                                  "name": "p1t2Txt",
+                                  "fill": "$text-primary",
+                                  "content": "Node.js",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 11,
+                                  "fontWeight": "500"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "iZczH",
+                              "name": "p1t3",
+                              "fill": "$accent-light",
+                              "cornerRadius": 4,
+                              "padding": [
+                                4,
+                                10
+                              ],
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "xrp6O",
+                                  "name": "p1t3Txt",
+                                  "fill": "$text-primary",
+                                  "content": "MongoDB",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 11,
+                                  "fontWeight": "500"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "j5XqA",
+                      "name": "proj2",
+                      "width": "fill_container",
+                      "fill": "$bg-card",
+                      "cornerRadius": 8,
+                      "layout": "vertical",
+                      "gap": 12,
+                      "padding": 20,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "nKj7G",
+                          "name": "proj2Title",
+                          "fill": "$text-primary",
+                          "content": "Task Management System",
+                          "fontFamily": "Inter",
+                          "fontSize": 16,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "Uiq5c",
+                          "name": "proj2Desc",
+                          "fill": "$text-secondary",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Real-time collaborative task management with Kanban boards and team analytics.",
+                          "lineHeight": 1.5,
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "kBqNl",
+                          "name": "proj2Tags",
+                          "gap": 8,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "KzslY",
+                              "name": "p2t1",
+                              "fill": "$accent-light",
+                              "cornerRadius": 4,
+                              "padding": [
+                                4,
+                                10
+                              ],
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "J4BJA",
+                                  "name": "p2t1Txt",
+                                  "fill": "$text-primary",
+                                  "content": "Vue.js",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 11,
+                                  "fontWeight": "500"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "Marr5",
+                              "name": "p2t2",
+                              "fill": "$accent-light",
+                              "cornerRadius": 4,
+                              "padding": [
+                                4,
+                                10
+                              ],
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "5vbmd",
+                                  "name": "p2t2Txt",
+                                  "fill": "$text-primary",
+                                  "content": "Firebase",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 11,
+                                  "fontWeight": "500"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "y5U2X",
+                      "name": "proj3",
+                      "width": "fill_container",
+                      "fill": "$bg-card",
+                      "cornerRadius": 8,
+                      "layout": "vertical",
+                      "gap": 12,
+                      "padding": 20,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "dYir2",
+                          "name": "proj3Title",
+                          "fill": "$text-primary",
+                          "content": "AI Chat Assistant",
+                          "fontFamily": "Inter",
+                          "fontSize": 16,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "T6Kd2",
+                          "name": "proj3Desc",
+                          "fill": "$text-secondary",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "An intelligent chatbot powered by LLM with context-aware multi-turn conversations.",
+                          "lineHeight": 1.5,
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "9yvwS",
+                          "name": "proj3Tags",
+                          "gap": 8,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "USjTW",
+                              "name": "p3t1",
+                              "fill": "$accent-light",
+                              "cornerRadius": 4,
+                              "padding": [
+                                4,
+                                10
+                              ],
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "9lH5j",
+                                  "name": "p3t1Txt",
+                                  "fill": "$text-primary",
+                                  "content": "Python",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 11,
+                                  "fontWeight": "500"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "ePh6v",
+                              "name": "p3t2",
+                              "fill": "$accent-light",
+                              "cornerRadius": 4,
+                              "padding": [
+                                4,
+                                10
+                              ],
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "elKt5",
+                                  "name": "p3t2Txt",
+                                  "fill": "$text-primary",
+                                  "content": "FastAPI",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 11,
+                                  "fontWeight": "500"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "dUAF2",
+              "name": "Education Section",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 20,
+              "padding": [
+                32,
+                0,
+                0,
+                0
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "0xphQ",
+                  "name": "eduEyebrow",
+                  "fill": "$accent",
+                  "content": "+ EDUCATION",
+                  "fontFamily": "Geist",
+                  "fontSize": 13,
+                  "fontWeight": "600",
+                  "letterSpacing": 1.5
+                },
+                {
+                  "type": "text",
+                  "id": "NwuXE",
+                  "name": "eduTitle",
+                  "fill": "$text-primary",
+                  "content": "Education",
+                  "fontFamily": "Inter",
+                  "fontSize": 32,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "frame",
+                  "id": "1Svaw",
+                  "name": "eduTimeline",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 24,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "nDbIr",
+                      "name": "edu1",
+                      "width": "fill_container",
+                      "fill": "$bg-card",
+                      "cornerRadius": 8,
+                      "gap": 24,
+                      "padding": 24,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "qXbgQ",
+                          "name": "edu1Left",
+                          "width": 160,
+                          "layout": "vertical",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "uDxy9",
+                              "name": "edu1Period",
+                              "fill": "$accent",
+                              "content": "2020 — 2024",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "e7mz7",
+                          "name": "edu1Right",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 8,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "cSLpX",
+                              "name": "edu1School",
+                              "fill": "$text-primary",
+                              "content": "Tsinghua University",
+                              "fontFamily": "Inter",
+                              "fontSize": 18,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "e8LPA",
+                              "name": "edu1Major",
+                              "fill": "$accent",
+                              "content": "Master of Computer Science",
+                              "fontFamily": "Inter",
+                              "fontSize": 14,
+                              "fontWeight": "500"
+                            },
+                            {
+                              "type": "text",
+                              "id": "rg6YS",
+                              "name": "edu1Courses",
+                              "fill": "$text-secondary",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "Machine Learning, Distributed Systems, Cloud Computing, Software Architecture",
+                              "lineHeight": 1.5,
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "text",
+                              "id": "Ffvh3",
+                              "name": "edu1Honor",
+                              "fill": "$accent",
+                              "content": "+ Outstanding Graduate Award",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "VSsYQ",
+                      "name": "edu2",
+                      "width": "fill_container",
+                      "fill": "$bg-card",
+                      "cornerRadius": 8,
+                      "gap": 24,
+                      "padding": 24,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "RaSmd",
+                          "name": "edu2Left",
+                          "width": 160,
+                          "layout": "vertical",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "9lDHj",
+                              "name": "edu2Period",
+                              "fill": "$accent",
+                              "content": "2016 — 2020",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "9nCey",
+                          "name": "edu2Right",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 8,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "Rte8M",
+                              "name": "edu2School",
+                              "fill": "$text-primary",
+                              "content": "Peking University",
+                              "fontFamily": "Inter",
+                              "fontSize": 18,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "CmSJj",
+                              "name": "edu2Major",
+                              "fill": "$accent",
+                              "content": "Bachelor of Software Engineering",
+                              "fontFamily": "Inter",
+                              "fontSize": 14,
+                              "fontWeight": "500"
+                            },
+                            {
+                              "type": "text",
+                              "id": "FxXrV",
+                              "name": "edu2Courses",
+                              "fill": "$text-secondary",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "Data Structures, Algorithms, Operating Systems, Database Systems, Computer Networks",
+                              "lineHeight": 1.5,
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "text",
+                              "id": "NWWfB",
+                              "name": "edu2Honor",
+                              "fill": "$accent",
+                              "content": "+ First-class Scholarship",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "Of0CY",
+          "name": "Footer",
+          "width": "fill_container",
+          "height": 60,
+          "fill": "$dark",
+          "padding": [
+            0,
+            80
+          ],
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "v4lYO",
+              "name": "footerTxt",
+              "fill": "$text-secondary",
+              "content": "© 2024 John Doe. All rights reserved.",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "normal"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "variables": {
+    "color-bg": {
+      "type": "color",
+      "value": "#FAFAF8"
+    },
+    "color-bg-alt": {
+      "type": "color",
+      "value": "#F0F0EC"
+    },
+    "color-border": {
+      "type": "color",
+      "value": "#E0E0DC"
+    },
+    "color-gray": {
+      "type": "color",
+      "value": "#8A8A88"
+    },
+    "color-gray-dark": {
+      "type": "color",
+      "value": "#5A5A58"
+    },
+    "color-gray-light": {
+      "type": "color",
+      "value": "#D4D4D0"
+    },
+    "color-primary": {
+      "type": "color",
+      "value": "#33FF66"
+    },
+    "color-primary-dark": {
+      "type": "color",
+      "value": "#1A1A1A"
+    },
+    "color-primary-light": {
+      "type": "color",
+      "value": "#EAFFF0"
+    },
+    "color-text": {
+      "type": "color",
+      "value": "#1A1A1A"
+    },
+    "color-text-light": {
+      "type": "color",
+      "value": "#8A8A88"
+    },
+    "font-body": {
+      "type": "string",
+      "value": "Inter"
+    },
+    "font-heading": {
+      "type": "string",
+      "value": "Anton"
+    },
+    "color-accent": {
+      "type": "color",
+      "value": "#33FF66"
+    },
+    "color-accent-dim": {
+      "type": "color",
+      "value": "#2ACC52"
+    },
+    "color-border-subtle": {
+      "type": "color",
+      "value": "#D4D4D0"
+    },
+    "color-surface-inverse": {
+      "type": "color",
+      "value": "#1A1A1A"
+    },
+    "color-surface-primary": {
+      "type": "color",
+      "value": "#FAFAF8"
+    },
+    "color-text-inverse": {
+      "type": "color",
+      "value": "#FFFFFF"
+    },
+    "font-caption": {
+      "type": "string",
+      "value": "Geist"
+    },
+    "accent": {
+      "type": "color",
+      "value": "#0E6BA8"
+    },
+    "accent-light": {
+      "type": "color",
+      "value": "#A6E1FA"
+    },
+    "bg-card": {
+      "type": "color",
+      "value": "#FFFFFF"
+    },
+    "bg-primary": {
+      "type": "color",
+      "value": "#EDF9FE"
+    },
+    "border": {
+      "type": "color",
+      "value": "#D1E8F8"
+    },
+    "dark": {
+      "type": "color",
+      "value": "#00072D"
+    },
+    "tab-active": {
+      "type": "color",
+      "value": "#0E6BA8"
+    },
+    "tab-inactive": {
+      "type": "color",
+      "value": "#7F8DAA"
+    },
+    "text-inverse": {
+      "type": "color",
+      "value": "#FFFFFF"
+    },
+    "text-primary": {
+      "type": "color",
+      "value": "#001C55"
+    },
+    "text-secondary": {
+      "type": "color",
+      "value": "#7F8DAA"
+    }
+  }
+}
