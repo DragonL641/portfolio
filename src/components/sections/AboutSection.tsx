@@ -2,19 +2,12 @@
 
 import { useTranslations } from "next-intl";
 import { motion } from "framer-motion";
-import { Mail, Phone, MapPin, Mountain, ChefHat, Camera, BookOpen } from "lucide-react";
+import { Mail, Phone, MapPin } from "lucide-react";
 
 const contactIconMap: Record<string, React.ComponentType<{ size?: number; className?: string }>> = {
   "lucide:mail": Mail,
   "lucide:phone": Phone,
   "lucide:map-pin": MapPin,
-};
-
-const interestIconMap: Record<string, React.ComponentType<{ size?: number }>> = {
-  "lucide:mountain": Mountain,
-  "lucide:chef-hat": ChefHat,
-  "lucide:camera": Camera,
-  "lucide:book-open": BookOpen,
 };
 
 export default function AboutSection() {
@@ -25,8 +18,6 @@ export default function AboutSection() {
     phone: { label: string; value: string };
     location: { label: string; value: string };
   };
-  const interests = t.raw("interests") as { name: string; icon: string }[];
-
   const contactItems = [
     { value: contact.email.value, label: contact.email.label, icon: "lucide:mail", href: `mailto:${contact.email.value}` },
     { value: contact.phone.value, label: contact.phone.label, icon: "lucide:phone", href: `tel:${contact.phone.value}` },
@@ -95,26 +86,6 @@ export default function AboutSection() {
         </motion.div>
       </div>
 
-      {/* Interests */}
-      <motion.div
-        className="mt-10"
-        initial={{ opacity: 0, y: 20 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.6, delay: 0.5 }}
-      >
-        <p className="mb-3 text-lg font-medium text-primary">+ {t("interestsTitle")}</p>
-        <div className="flex flex-wrap gap-3">
-          {interests.map((interest) => {
-            const IconComp = interestIconMap[interest.icon];
-            return (
-              <span key={interest.name} className="inline-flex items-center gap-2 rounded-full border border-border px-4 py-2 text-sm transition-colors hover:border-primary hover:text-primary">
-                {IconComp && <IconComp size={16} />}
-                {interest.name}
-              </span>
-            );
-          })}
-        </div>
-      </motion.div>
     </div>
   );
 }
