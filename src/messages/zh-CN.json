@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "title": "个人简历",
-    "description": "全栈开发者个人简历网站"
+    "title": "Liu Ziyi - 个人简历",
+    "description": "软件开发工程师个人简历网站"
   },
   "tabs": {
     "home": "首页",
@@ -12,8 +12,8 @@
   },
   "hero": {
     "greeting": "你好，我是",
-    "name": "John Doe",
-    "subtitle": "一位充满热情的全栈开发者，拥有5年以上构建可扩展Web应用的丰富经验。",
+    "name": "Liu Ziyi",
+    "subtitle": "软件开发工程师 · 后端开发 & 研究者",
     "resumeLink": "/resume.zip",
     "resumeLabel": "下载简历"
   },
@@ -21,21 +21,43 @@
     "eyebrow": "关于我",
     "title": "关于",
     "bioParagraphs": [
-      "一位充满热情的全栈开发者，拥有5年以上构建可扩展Web应用的丰富经验。专注于React、Node.js和云技术，致力于创造优雅的解决方案。",
-      "致力于在设计与技术之间架起桥梁，用代码解决现实世界的问题。"
+      "软件开发工程师，专注于后端开发和系统可靠性工程。在华为大型运营商网络维护平台中担任多个核心角色，贡献超过 5 万行代码。",
+      "拥有可靠性工程与优化研究背景，发表 SCI 论文一篇。擅长将工程实践与研究方法相结合，解决复杂系统问题。"
     ],
     "contact": {
-      "email": { "label": "邮箱", "value": "john@example.com" },
-      "phone": { "label": "电话", "value": "+86 138-0000-0000" },
-      "location": { "label": "地址", "value": "中国，北京" }
+      "email": { "label": "邮箱", "value": "zachary.liu.ziyi@outlook.com" },
+      "phone": { "label": "电话", "value": "+86-182-7928-2183" },
+      "location": { "label": "地址", "value": "中国" }
     },
-    "contactTitle": "联系方式",
-    "interestsTitle": "兴趣爱好",
-    "interests": [
-      { "name": "徒步", "icon": "lucide:mountain" },
-      { "name": "烹饪", "icon": "lucide:chef-hat" },
-      { "name": "摄影", "icon": "lucide:camera" },
-      { "name": "阅读", "icon": "lucide:book-open" }
+    "contactTitle": "联系方式"
+  },
+  "showcase": {
+    "title": "What I Do?",
+    "items": [
+      {
+        "title": "登山徒步",
+        "tags": ["户外", "探险"],
+        "description": "⚡ 热爱挑战自然，在山间寻找灵感与宁静\n⚡ 用脚步丈量世界，用镜头记录沿途风景",
+        "image": "/portfolio/images/showcase/hiking.jpg"
+      },
+      {
+        "title": "摄影",
+        "tags": ["风光", "人文"],
+        "description": "⚡ 记录生活中的光影瞬间\n⚡ 用镜头捕捉世界的美与真实",
+        "image": "/portfolio/images/showcase/photography.jpg"
+      },
+      {
+        "title": "开源项目",
+        "tags": ["GitHub", "创造"],
+        "description": "⚡ 用代码解决实际问题，享受创造的乐趣\n⚡ 在开源社区中学习与分享",
+        "image": "/portfolio/images/showcase/opensource.jpg"
+      },
+      {
+        "title": "旅行探索",
+        "tags": ["探索", "体验"],
+        "description": "⚡ 去看看更大的世界，体验不同的文化\n⚡ 在旅途中成长，在探索中发现自我",
+        "image": "/portfolio/images/showcase/travel.jpg"
+      }
     ]
   },
   "experience": {
@@ -45,20 +67,20 @@
         "title": "工作",
         "items": [
           {
-            "company": "字节跳动",
-            "role": "高级开发工程师 · 全栈开发",
-            "period": "2022 — 至今",
-            "location": "北京",
-            "description": "领导开发了服务千万级用户的微服务平台。设计并实现了RESTful API，优化了数据库查询性能，并指导初级开发者成长。",
-            "logo": "/images/company/bytedance.png"
+            "company": "华为",
+            "role": "开发工程师 · CIE / SRE / MDE",
+            "period": "2024 — 至今",
+            "location": "",
+            "description": "大型运营商网络维护平台核心开发者，累计贡献超过 5 万行代码。负责系统可靠性保障、CI/CD 流水线建设与安全漏洞响应。",
+            "logo": "/images/company/huawei.png"
           },
           {
-            "company": "阿里巴巴集团",
-            "role": "软件工程师 · 后端开发",
-            "period": "2020 — 2022",
-            "location": "杭州",
-            "description": "开发和维护高流量电商服务。实施缓存策略，将响应时间降低了40%。与跨职能团队紧密协作，交付多个核心功能。",
-            "logo": "/images/company/alibaba.png"
+            "company": "深信服",
+            "role": "销售经理",
+            "period": "2023 — 2024",
+            "location": "",
+            "description": "网络安全产品市场推广与客户需求分析。",
+            "logo": "/images/company/sangfor.png"
           }
         ]
       }
@@ -68,43 +90,42 @@
     "title": "技能",
     "techSkills": [
       {
-        "title": "前端",
+        "title": "后端开发",
         "items": [
-          { "name": "React / Next.js", "icon": "logos:react" },
-          { "name": "TypeScript", "icon": "logos:typescript-icon" },
-          { "name": "CSS / Tailwind", "icon": "logos:tailwindcss-icon" },
-          { "name": "Vue.js", "icon": "logos:vue" }
+          { "name": "Spring Boot", "icon": "logos:spring-icon" },
+          { "name": "Maven", "icon": "logos:maven-icon" },
+          { "name": "MyBatis / JPA", "icon": "logos:hibernate-icon" },
+          { "name": "消息队列", "icon": "logos:rabbitmq-icon" }
         ]
       },
       {
-        "title": "后端",
+        "title": "基础设施",
         "items": [
-          { "name": "Node.js / Express", "icon": "logos:nodejs-icon" },
-          { "name": "Python / Django", "icon": "logos:python" },
-          { "name": "PostgreSQL / MongoDB", "icon": "logos:postgresql" }
+          { "name": "Linux", "icon": "logos:linux-tux" },
+          { "name": "Prometheus", "icon": "logos:prometheus" },
+          { "name": "CI/CD Pipeline", "icon": "logos:jenkins" },
+          { "name": "Git", "icon": "logos:git-icon" }
         ]
       },
       {
-        "title": "工具与DevOps",
+        "title": "安全工程",
         "items": [
-          { "name": "Docker / Kubernetes", "icon": "logos:docker-icon" },
-          { "name": "AWS / GCP", "icon": "logos:aws" },
-          { "name": "Git / CI/CD", "icon": "logos:git-icon" }
+          { "name": "SBOM 管理", "icon": "lucide:shield-check" },
+          { "name": "CVE 漏洞响应", "icon": "lucide:bug" }
         ]
       }
     ],
     "languagesTitle": "语言能力",
     "languages": [
-      { "name": "英语", "level": "Fluent" },
-      { "name": "中文", "level": "Native" },
-      { "name": "日语", "level": "N2" }
+      { "name": "英语", "level": "雅思 7.5 · 托业 900 · CET-6" },
+      { "name": "中文", "level": "母语" }
     ],
-    "certifications": {
-      "title": "专业认证",
+    "languageScores": {
+      "title": "英语能力",
       "items": [
-        { "name": "AWS解决方案架构师", "org": "Amazon Web Services", "year": "2023", "logo": "/images/certs/aws.png" },
-        { "name": "Google Cloud专业人士", "org": "Google Cloud", "year": "2022", "logo": "/images/certs/gcp.png" },
-        { "name": "Kubernetes管理员认证", "org": "CNCF", "year": "2023", "logo": "/images/certs/k8s.png" }
+        { "name": "IELTS", "score": "7.5" },
+        { "name": "TOEIC", "score": "900" },
+        { "name": "CET-6", "score": "通过" }
       ]
     }
   },
@@ -124,31 +145,30 @@
     "title": "教育经历",
     "degrees": [
       {
-        "university": "清华大学",
-        "major": "计算机科学与技术（硕士）",
-        "period": "2020 — 2024",
-        "courses": "主修课程：机器学习、分布式系统、云计算、软件架构",
-        "honor": "优秀毕业生",
-        "logo": "/images/university/tsinghua.png"
+        "university": "西北工业大学",
+        "major": "机械工程（硕士）",
+        "period": "2020 — 2023",
+        "courses": "研究方向：可靠性工程与优化 | 发表 SCI 论文 1 篇",
+        "honor": "SCI 论文",
+        "logo": "/images/university/nwpu.png"
       },
       {
-        "university": "北京大学",
-        "major": "软件工程（学士）",
+        "university": "陕西科技大学",
+        "major": "本科",
         "period": "2016 — 2020",
-        "courses": "主修课程：数据结构、算法、操作系统、数据库系统、计算机网络",
-        "honor": "一等奖学金",
-        "logo": "/images/university/pku.png"
+        "courses": "",
+        "honor": "",
+        "logo": "/images/university/sust.png"
       }
     ]
   },
   "socialLinks": [
-    { "name": "GitHub", "url": "https://github.com", "icon": "lucide:github" },
-    { "name": "LinkedIn", "url": "https://linkedin.com", "icon": "lucide:linkedin" },
-    { "name": "Twitter", "url": "https://twitter.com", "icon": "lucide:twitter" },
-    { "name": "Email", "url": "mailto:john@example.com", "icon": "lucide:mail" }
+    { "name": "GitHub", "url": "https://github.com/DragonL641", "icon": "lucide:github" },
+    { "name": "LinkedIn", "url": "https://www.linkedin.com/in/dragon-liu-182462373/", "icon": "lucide:linkedin" },
+    { "name": "Email", "url": "mailto:zachary.liu.ziyi@outlook.com", "icon": "lucide:mail" }
   ],
   "footer": {
-    "copyright": "© 2024 John Doe. All rights reserved."
+    "copyright": "© 2024 Liu Ziyi. All rights reserved."
   },
   "languageSwitcher": {
     "zh": "中文",
