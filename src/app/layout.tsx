@@ -1,5 +1,6 @@
 import { Inter, Caveat, Noto_Sans_SC, Noto_Sans_KR } from "next/font/google";
 import "./globals.css";
+import { cn } from "@/lib/utils";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -31,7 +32,7 @@ export default function RootLayout({
   return (
     <html
       lang="zh-CN"
-      className={`${inter.variable} ${notoSansSC.variable} ${notoSansKR.variable} ${caveat.variable} antialiased`}
+      className={cn("antialiased", inter.variable, notoSansSC.variable, notoSansKR.variable, caveat.variable)}
     >
       <body suppressHydrationWarning className="flex min-h-screen flex-col bg-background font-body text-text">
         {children}
