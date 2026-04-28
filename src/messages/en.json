@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "title": "Personal Resume",
-    "description": "Full-stack developer personal resume website"
+    "title": "Liu Ziyi - Personal Resume",
+    "description": "Software developer personal resume website"
   },
   "tabs": {
     "home": "Home",
@@ -12,8 +12,8 @@
   },
   "hero": {
     "greeting": "Hi all, I am",
-    "name": "John Doe",
-    "subtitle": "A passionate full-stack developer with 5+ years of experience in building scalable web applications.",
+    "name": "Liu Ziyi",
+    "subtitle": "Software Developer · Backend Engineering & Research",
     "resumeLink": "/resume.zip",
     "resumeLabel": "Download Resume"
   },
@@ -21,21 +21,43 @@
     "eyebrow": "About Me",
     "title": "About",
     "bioParagraphs": [
-      "A passionate full-stack developer with 5+ years of experience in building scalable web applications. Specialized in React, Node.js, and cloud technologies.",
-      "Dedicated to creating elegant solutions that bridge the gap between design and technology."
+      "Software developer focused on backend engineering and system reliability. Contributed 50k+ lines of code as a core developer on Huawei's large-scale carrier network maintenance platform.",
+      "Background in reliability engineering and optimization research with one SCI publication. Skilled at combining engineering practice with research methodology to solve complex system problems."
     ],
     "contact": {
-      "email": { "label": "EMAIL", "value": "john@example.com" },
-      "phone": { "label": "PHONE", "value": "+86 138-0000-0000" },
-      "location": { "label": "LOCATION", "value": "Beijing, China" }
+      "email": { "label": "EMAIL", "value": "zachary.liu.ziyi@outlook.com" },
+      "phone": { "label": "PHONE", "value": "+86-182-7928-2183" },
+      "location": { "label": "LOCATION", "value": "China" }
     },
-    "contactTitle": "Get in Touch",
-    "interestsTitle": "Interests",
-    "interests": [
-      { "name": "Hiking", "icon": "lucide:mountain" },
-      { "name": "Cooking", "icon": "lucide:chef-hat" },
-      { "name": "Photography", "icon": "lucide:camera" },
-      { "name": "Reading", "icon": "lucide:book-open" }
+    "contactTitle": "Get in Touch"
+  },
+  "showcase": {
+    "title": "What I Do?",
+    "items": [
+      {
+        "title": "Hiking & Trekking",
+        "tags": ["Outdoor", "Adventure"],
+        "description": "⚡ Embracing challenges in nature, finding inspiration in the mountains\n⚡ Measuring the world with footsteps, capturing scenery along the way",
+        "image": "/portfolio/images/showcase/hiking.jpg"
+      },
+      {
+        "title": "Photography",
+        "tags": ["Landscape", "Culture"],
+        "description": "⚡ Capturing moments of light and shadow in daily life\n⚡ Using the lens to catch the beauty and truth of the world",
+        "image": "/portfolio/images/showcase/photography.jpg"
+      },
+      {
+        "title": "Open Source",
+        "tags": ["GitHub", "Creation"],
+        "description": "⚡ Solving real problems with code, enjoying the joy of creation\n⚡ Learning and sharing in the open source community",
+        "image": "/portfolio/images/showcase/opensource.jpg"
+      },
+      {
+        "title": "Travel & Explore",
+        "tags": ["Explore", "Experience"],
+        "description": "⚡ Seeing the bigger world, experiencing different cultures\n⚡ Growing through journeys, discovering oneself through exploration",
+        "image": "/portfolio/images/showcase/travel.jpg"
+      }
     ]
   },
   "experience": {
@@ -45,20 +67,20 @@
         "title": "Work",
         "items": [
           {
-            "company": "ByteDance",
-            "role": "Senior Developer · Full-Stack",
-            "period": "2022 — Present",
-            "location": "Beijing",
-            "description": "Led the development of a microservices platform serving 10M+ users. Designed and implemented RESTful APIs, optimized database queries, and mentored junior developers.",
-            "logo": "/images/company/bytedance.png"
+            "company": "Huawei",
+            "role": "Developer · CIE / SRE / MDE",
+            "period": "2024 — Present",
+            "location": "",
+            "description": "Core developer on a large-scale carrier network maintenance platform, contributing 50k+ lines of code. Responsible for system reliability assurance, CI/CD pipeline development, and security vulnerability response.",
+            "logo": "/images/company/huawei.png"
           },
           {
-            "company": "Alibaba Group",
-            "role": "Software Engineer · Backend",
-            "period": "2020 — 2022",
-            "location": "Hangzhou",
-            "description": "Developed and maintained high-traffic e-commerce services. Implemented caching strategies that reduced response times by 40%. Collaborated with cross-functional teams.",
-            "logo": "/images/company/alibaba.png"
+            "company": "Sangfor",
+            "role": "Sales Manager",
+            "period": "2023 — 2024",
+            "location": "",
+            "description": "Cybersecurity product marketing and customer needs analysis.",
+            "logo": "/images/company/sangfor.png"
           }
         ]
       }
@@ -68,43 +90,42 @@
     "title": "Skills",
     "techSkills": [
       {
-        "title": "Frontend",
+        "title": "Backend Development",
         "items": [
-          { "name": "React / Next.js", "icon": "logos:react" },
-          { "name": "TypeScript", "icon": "logos:typescript-icon" },
-          { "name": "CSS / Tailwind", "icon": "logos:tailwindcss-icon" },
-          { "name": "Vue.js", "icon": "logos:vue" }
+          { "name": "Spring Boot", "icon": "logos:spring-icon" },
+          { "name": "Maven", "icon": "logos:maven-icon" },
+          { "name": "MyBatis / JPA", "icon": "logos:hibernate-icon" },
+          { "name": "Message Queue", "icon": "logos:rabbitmq-icon" }
         ]
       },
       {
-        "title": "Backend",
+        "title": "Infrastructure",
         "items": [
-          { "name": "Node.js / Express", "icon": "logos:nodejs-icon" },
-          { "name": "Python / Django", "icon": "logos:python" },
-          { "name": "PostgreSQL / MongoDB", "icon": "logos:postgresql" }
+          { "name": "Linux", "icon": "logos:linux-tux" },
+          { "name": "Prometheus", "icon": "logos:prometheus" },
+          { "name": "CI/CD Pipeline", "icon": "logos:jenkins" },
+          { "name": "Git", "icon": "logos:git-icon" }
         ]
       },
       {
-        "title": "Tools & DevOps",
+        "title": "Security Engineering",
         "items": [
-          { "name": "Docker / Kubernetes", "icon": "logos:docker-icon" },
-          { "name": "AWS / GCP", "icon": "logos:aws" },
-          { "name": "Git / CI/CD", "icon": "logos:git-icon" }
+          { "name": "SBOM Management", "icon": "lucide:shield-check" },
+          { "name": "CVE Response", "icon": "lucide:bug" }
         ]
       }
     ],
     "languagesTitle": "Languages",
     "languages": [
-      { "name": "English", "level": "Fluent" },
-      { "name": "Mandarin", "level": "Native" },
-      { "name": "Japanese", "level": "N2" }
+      { "name": "English", "level": "IELTS 7.5 · TOEIC 900 · CET-6" },
+      { "name": "Chinese", "level": "Native" }
     ],
-    "certifications": {
-      "title": "Certifications",
+    "languageScores": {
+      "title": "English Proficiency",
       "items": [
-        { "name": "AWS Solutions Architect", "org": "Amazon Web Services", "year": "2023", "logo": "/images/certs/aws.png" },
-        { "name": "Google Cloud Professional", "org": "Google Cloud", "year": "2022", "logo": "/images/certs/gcp.png" },
-        { "name": "Certified Kubernetes Admin", "org": "CNCF", "year": "2023", "logo": "/images/certs/k8s.png" }
+        { "name": "IELTS", "score": "7.5" },
+        { "name": "TOEIC", "score": "900" },
+        { "name": "CET-6", "score": "Passed" }
       ]
     }
   },
@@ -124,31 +145,30 @@
     "title": "Education",
     "degrees": [
       {
-        "university": "Tsinghua University",
-        "major": "Master of Computer Science",
-        "period": "2020 — 2024",
-        "courses": "Major courses: Machine Learning, Distributed Systems, Cloud Computing, Software Architecture",
-        "honor": "Outstanding Graduate Award",
-        "logo": "/images/university/tsinghua.png"
+        "university": "Northwestern Polytechnical University",
+        "major": "M.S. in Mechanical Engineering",
+        "period": "2020 — 2023",
+        "courses": "Research: Reliability Engineering & Optimization | Published 1 SCI paper",
+        "honor": "SCI Publication",
+        "logo": "/images/university/nwpu.png"
       },
       {
-        "university": "Peking University",
-        "major": "Bachelor of Software Engineering",
+        "university": "Shaanxi University of Science and Technology",
+        "major": "Bachelor's Degree",
         "period": "2016 — 2020",
-        "courses": "Major courses: Data Structures, Algorithms, Operating Systems, Database Systems, Computer Networks",
-        "honor": "First-class Scholarship",
-        "logo": "/images/university/pku.png"
+        "courses": "",
+        "honor": "",
+        "logo": "/images/university/sust.png"
       }
     ]
   },
   "socialLinks": [
-    { "name": "GitHub", "url": "https://github.com", "icon": "lucide:github" },
-    { "name": "LinkedIn", "url": "https://linkedin.com", "icon": "lucide:linkedin" },
-    { "name": "Twitter", "url": "https://twitter.com", "icon": "lucide:twitter" },
-    { "name": "Email", "url": "mailto:john@example.com", "icon": "lucide:mail" }
+    { "name": "GitHub", "url": "https://github.com/DragonL641", "icon": "lucide:github" },
+    { "name": "LinkedIn", "url": "https://www.linkedin.com/in/dragon-liu-182462373/", "icon": "lucide:linkedin" },
+    { "name": "Email", "url": "mailto:zachary.liu.ziyi@outlook.com", "icon": "lucide:mail" }
   ],
   "footer": {
-    "copyright": "© 2024 John Doe. All rights reserved."
+    "copyright": "© 2024 Liu Ziyi. All rights reserved."
   },
   "languageSwitcher": {
     "zh": "中文",
