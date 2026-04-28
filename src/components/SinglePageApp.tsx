@@ -5,6 +5,7 @@ import { useTranslations } from "next-intl";
 import Hero from "@/components/sections/Hero";
 import TabNav from "@/components/sections/TabNav";
 import AboutSection from "@/components/sections/AboutSection";
+import ShowcaseSection from "@/components/sections/ShowcaseSection";
 import ExperienceSection from "@/components/sections/ExperienceSection";
 import SkillsSection from "@/components/sections/SkillsSection";
 import ProjectsSection from "@/components/sections/ProjectsSection";
@@ -38,7 +39,12 @@ export default function SinglePageApp() {
       <TabNav tabs={tabs} activeTab={activeTab} onTabChange={handleTabChange} />
       <Hero />
       <div ref={contentRef} className="min-h-[60vh]">
-        {activeTab === "home" && <AboutSection />}
+        {activeTab === "home" && (
+          <>
+            <AboutSection />
+            <ShowcaseSection />
+          </>
+        )}
         {activeTab === "experience" && <ExperienceSection />}
         {activeTab === "skills" && <SkillsSection />}
         {activeTab === "projects" && <ProjectsSection />}
