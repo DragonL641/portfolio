@@ -5,7 +5,7 @@ import { motion } from "framer-motion";
 import { Icon } from "@iconify/react";
 import { Download } from "lucide-react";
 import Image from "next/image";
-import { Button } from "@/components/ui/button";
+import { Button, buttonVariants } from "@/components/ui/button";
 
 export default function Hero() {
   const t = useTranslations();
@@ -56,37 +56,29 @@ export default function Hero() {
           {/* Social buttons */}
           <div className="mt-5 flex flex-wrap justify-center gap-3 md:justify-start">
             {socialLinks.map((link) => (
-              <Button
+              <a
                 key={link.name}
-                variant="outline"
-                size="sm"
-                asChild
+                href={link.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className={buttonVariants({ variant: "outline", size: "sm" })}
               >
-                <a
-                  href={link.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="flex items-center gap-2"
-                >
-                  <Icon icon={link.icon} width={18} />
-                  {link.name}
-                </a>
-              </Button>
+                <Icon icon={link.icon} width={18} />
+                {link.name}
+              </a>
             ))}
           </div>
 
           {/* Resume button */}
           <div className="mt-5">
-            <Button asChild>
-              <a
-                href={t("hero.resumeLink")}
-                download
-                className="flex items-center gap-2"
-              >
-                <Download size={16} />
-                {t("hero.resumeLabel")}
-              </a>
-            </Button>
+            <a
+              href={t("hero.resumeLink")}
+              download
+              className={buttonVariants({ className: "flex items-center gap-2" })}
+            >
+              <Download size={16} />
+              {t("hero.resumeLabel")}
+            </a>
           </div>
         </div>
       </motion.div>
