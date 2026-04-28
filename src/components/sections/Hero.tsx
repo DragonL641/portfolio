@@ -5,6 +5,7 @@ import { motion } from "framer-motion";
 import { Icon } from "@iconify/react";
 import { Download } from "lucide-react";
 import Image from "next/image";
+import { Button } from "@/components/ui/button";
 
 export default function Hero() {
   const t = useTranslations();
@@ -55,29 +56,37 @@ export default function Hero() {
           {/* Social buttons */}
           <div className="mt-5 flex flex-wrap justify-center gap-3 md:justify-start">
             {socialLinks.map((link) => (
-              <a
+              <Button
                 key={link.name}
-                href={link.url}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="flex items-center gap-2 rounded px-4 py-2 text-sm font-medium text-text-light transition-colors hover:bg-primary hover:text-white"
+                variant="outline"
+                size="sm"
+                asChild
               >
-                <Icon icon={link.icon} width={18} />
-                {link.name}
-              </a>
+                <a
+                  href={link.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center gap-2"
+                >
+                  <Icon icon={link.icon} width={18} />
+                  {link.name}
+                </a>
+              </Button>
             ))}
           </div>
 
           {/* Resume button */}
           <div className="mt-5">
-            <a
-              href={t("hero.resumeLink")}
-              download
-              className="inline-flex items-center gap-2 rounded bg-primary px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-primary-dark"
-            >
-              <Download size={16} />
-              {t("hero.resumeLabel")}
-            </a>
+            <Button asChild>
+              <a
+                href={t("hero.resumeLink")}
+                download
+                className="flex items-center gap-2"
+              >
+                <Download size={16} />
+                {t("hero.resumeLabel")}
+              </a>
+            </Button>
           </div>
         </div>
       </motion.div>
