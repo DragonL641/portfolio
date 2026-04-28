@@ -11,10 +11,10 @@ import ProjectsSection from "@/components/sections/ProjectsSection";
 import EducationSection from "@/components/sections/EducationSection";
 import FooterSection from "@/components/sections/FooterSection";
 
-type TabKey = "about" | "experience" | "skills" | "projects" | "education";
+type TabKey = "home" | "education" | "experience" | "projects" | "skills";
 
 export default function SinglePageApp() {
-  const [activeTab, setActiveTab] = useState<TabKey>("about");
+  const [activeTab, setActiveTab] = useState<TabKey>("home");
   const contentRef = useRef<HTMLDivElement>(null);
   const t = useTranslations();
 
@@ -26,11 +26,11 @@ export default function SinglePageApp() {
   };
 
   const tabs: { key: TabKey; label: string }[] = [
-    { key: "about", label: t("tabs.about") },
-    { key: "experience", label: t("tabs.experience") },
-    { key: "skills", label: t("tabs.skills") },
-    { key: "projects", label: t("tabs.projects") },
+    { key: "home", label: t("tabs.home") },
     { key: "education", label: t("tabs.education") },
+    { key: "experience", label: t("tabs.experience") },
+    { key: "projects", label: t("tabs.projects") },
+    { key: "skills", label: t("tabs.skills") },
   ];
 
   return (
@@ -38,7 +38,7 @@ export default function SinglePageApp() {
       <TabNav tabs={tabs} activeTab={activeTab} onTabChange={handleTabChange} />
       <Hero />
       <div ref={contentRef} className="min-h-[60vh]">
-        {activeTab === "about" && <AboutSection />}
+        {activeTab === "home" && <AboutSection />}
         {activeTab === "experience" && <ExperienceSection />}
         {activeTab === "skills" && <SkillsSection />}
         {activeTab === "projects" && <ProjectsSection />}

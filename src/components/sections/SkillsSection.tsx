@@ -3,6 +3,7 @@
 import { useTranslations } from "next-intl";
 import { motion } from "framer-motion";
 import { Icon } from "@iconify/react";
+import { Monitor, Server, Wrench, Award } from "lucide-react";
 
 export default function SkillsSection() {
   const t = useTranslations("skills");
@@ -41,15 +42,9 @@ export default function SkillsSection() {
           <div className={`flex-1 ${ci % 2 === 1 ? "md:order-2" : ""}`}>
             <div className="flex items-center justify-center">
               <div className="flex h-32 w-32 items-center justify-center rounded-2xl bg-primary/10">
-                <Icon
-                  icon={
-                    ci === 0 ? "lucide:monitor" :
-                    ci === 1 ? "lucide:server" :
-                    "lucide:wrench"
-                  }
-                  width={56}
-                  className="text-primary"
-                />
+                {ci === 0 ? <Monitor size={56} className="text-primary" /> :
+                 ci === 1 ? <Server size={56} className="text-primary" /> :
+                 <Wrench size={56} className="text-primary" />}
               </div>
             </div>
           </div>
@@ -79,7 +74,7 @@ export default function SkillsSection() {
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.6, delay: 0.3 }}
       >
-        <p className="mb-4 text-lg font-medium text-primary">+ Languages</p>
+        <p className="mb-4 text-lg font-medium text-primary">+ {t("languagesTitle")}</p>
         <div className="flex flex-wrap gap-4">
           {languages.map((lang, i) => (
             <div key={i} className="flex items-center gap-2 rounded border border-border px-4 py-2">
@@ -102,13 +97,12 @@ export default function SkillsSection() {
           {certifications.items.map((cert, i) => (
             <div
               key={i}
-              className="group relative w-full overflow-hidden rounded-[5px] border border-border text-center md:w-[30%]"
-              style={{ boxShadow: "5px 5px 5px #d9dbdf", marginBottom: 30 }}
+              className="shadow-[5px_5px_5px_var(--color-card-shadow)] group relative mb-[30px] w-full overflow-hidden rounded-[5px] border border-border text-center md:w-[30%]"
             >
               {/* Logo area */}
               <div className="flex items-center justify-center py-3">
                 <div className="flex h-[80px] w-[80px] items-center justify-center rounded-full bg-primary/10">
-                  <Icon icon="lucide:award" width={32} className="text-primary" />
+                  <Award size={32} className="text-primary" />
                 </div>
               </div>
               {/* Text */}

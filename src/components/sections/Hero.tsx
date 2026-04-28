@@ -3,29 +3,41 @@
 import { useTranslations } from "next-intl";
 import { motion } from "framer-motion";
 import { Icon } from "@iconify/react";
-import FeelingProud from "@/components/illustrations/FeelingProud";
+import { Download } from "lucide-react";
+import Image from "next/image";
 
 export default function Hero() {
   const t = useTranslations();
 
-  const socialLinks = [
-    { name: "GitHub", url: "https://github.com", icon: "lucide:github" },
-    { name: "LinkedIn", url: "https://linkedin.com", icon: "lucide:linkedin" },
-    { name: "Twitter", url: "https://twitter.com", icon: "lucide:twitter" },
-    { name: "Email", url: "mailto:john@example.com", icon: "lucide:mail" },
-  ];
+  const socialLinks = t.raw("socialLinks") as { name: string; url: string; icon: string }[];
 
   return (
     <div className="mx-auto w-[90%] px-[10px] pt-8 pb-4">
       <motion.div
-        className="flex flex-col gap-8 md:flex-row md:items-start"
+        className="flex flex-col gap-8 md:flex-row md:items-center"
         initial={{ opacity: 0, y: 40 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.8 }}
       >
-        {/* Left: Text */}
-        <div className="flex-1 md:mt-20">
-          <span className="text-[30px] font-medium text-text-light md:text-[30px]">
+        {/* Left: Photo */}
+        <motion.div
+          className="flex flex-1 items-center justify-center"
+          initial={{ opacity: 0, scale: 0.9 }}
+          animate={{ opacity: 1, scale: 1 }}
+          transition={{ delay: 0.3, duration: 0.8 }}
+        >
+          <Image
+            src="/portfolio/images/hero.png"
+            alt="Profile"
+            width={400}
+            height={400}
+            className="h-auto w-full max-w-[400px] rounded-lg object-cover"
+          />
+        </motion.div>
+
+        {/* Right: Text */}
+        <div className="flex-1 text-center md:text-left">
+          <span className="text-[30px] font-medium text-text-light">
             {t("hero.greeting")}
           </span>
           <br />
@@ -41,7 +53,7 @@ export default function Hero() {
           </p>
 
           {/* Social buttons */}
-          <div className="mt-5 flex flex-wrap gap-3">
+          <div className="mt-5 flex flex-wrap justify-center gap-3 md:justify-start">
             {socialLinks.map((link) => (
               <a
                 key={link.name}
@@ -63,21 +75,11 @@ export default function Hero() {
               download
               className="inline-flex items-center gap-2 rounded bg-primary px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-primary-dark"
             >
-              <Icon icon="lucide:download" width={16} />
+              <Download size={16} />
               {t("hero.resumeLabel")}
             </a>
           </div>
         </div>
-
-        {/* Right: SVG illustration */}
-        <motion.div
-          className="flex-1"
-          initial={{ opacity: 0, scale: 0.9 }}
-          animate={{ opacity: 1, scale: 1 }}
-          transition={{ delay: 0.3, duration: 0.8 }}
-        >
-          <FeelingProud />
-        </motion.div>
       </motion.div>
     </div>
   );

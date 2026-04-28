@@ -1,4 +1,10 @@
+.idea/
+masterPortfolio/
+.DS_Store
+.env*
+*.tsbuildinfo
 .superpowers/
 node_modules/
 .next/
 out/
+public/resume.zip

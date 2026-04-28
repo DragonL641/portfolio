@@ -4,24 +4,22 @@
     "description": "全栈开发者个人简历网站"
   },
   "tabs": {
-    "about": "关于",
+    "home": "首页",
+    "education": "教育",
     "experience": "经历",
-    "skills": "技能",
     "projects": "项目",
-    "education": "教育"
+    "skills": "技能"
   },
   "hero": {
     "greeting": "你好，我是",
     "name": "John Doe",
-    "role": "全栈开发者",
     "subtitle": "一位充满热情的全栈开发者，拥有5年以上构建可扩展Web应用的丰富经验。",
-    "resumeLink": "/resume.pdf",
+    "resumeLink": "/resume.zip",
     "resumeLabel": "下载简历"
   },
   "about": {
     "eyebrow": "关于我",
     "title": "关于",
-    "titleLine2": "我",
     "bioParagraphs": [
       "一位充满热情的全栈开发者，拥有5年以上构建可扩展Web应用的丰富经验。专注于React、Node.js和云技术，致力于创造优雅的解决方案。",
       "致力于在设计与技术之间架起桥梁，用代码解决现实世界的问题。"
@@ -31,6 +29,8 @@
       "phone": { "label": "电话", "value": "+86 138-0000-0000" },
       "location": { "label": "地址", "value": "中国，北京" }
     },
+    "contactTitle": "联系方式",
+    "interestsTitle": "兴趣爱好",
     "interests": [
       { "name": "徒步", "icon": "lucide:mountain" },
       { "name": "烹饪", "icon": "lucide:chef-hat" },
@@ -93,6 +93,7 @@
         ]
       }
     ],
+    "languagesTitle": "语言能力",
     "languages": [
       { "name": "英语", "level": "Fluent" },
       { "name": "中文", "level": "Native" },
@@ -109,27 +110,13 @@
   },
   "projects": {
     "title": "项目",
+    "viewProject": "查看项目",
     "items": [
       {
-        "title": "电商平台",
-        "description": "一个功能完整的在线购物平台，支持实时库存管理、支付处理和数据分析仪表盘。",
-        "tags": ["React", "Node.js", "MongoDB"],
-        "image": "/images/project-ecommerce.jpg",
-        "link": "#"
-      },
-      {
-        "title": "任务管理系统",
-        "description": "实时协作任务管理工具，支持看板视图、团队分析和自动化工作流触发器。",
-        "tags": ["Vue.js", "Firebase", "Tailwind"],
-        "image": "/images/project-task.jpg",
-        "link": "#"
-      },
-      {
-        "title": "AI聊天助手",
-        "description": "基于大语言模型的智能聊天机器人，支持上下文感知和多轮对话。",
-        "tags": ["Python", "OpenAI", "FastAPI"],
-        "image": "/images/project-ai-chat.jpg",
-        "link": "#"
+        "title": "SkillPanel",
+        "description": "Claude Code Skills 管理工具，提供自定义技能的目录浏览与一键启停、插件技能查看、AI 智能分析以及批量操作功能。",
+        "tags": ["TypeScript", "React", "Express", "Vite", "Tailwind CSS"],
+        "link": "https://github.com/DragonL641/SkillPanel"
       }
     ]
   },

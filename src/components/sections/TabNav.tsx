@@ -4,7 +4,7 @@ import { useState } from "react";
 import { useTranslations } from "next-intl";
 import LanguageSwitcher from "@/components/layout/LanguageSwitcher";
 
-type TabKey = "about" | "experience" | "skills" | "projects" | "education";
+type TabKey = "home" | "education" | "experience" | "projects" | "skills";
 
 interface TabNavProps {
   tabs: { key: TabKey; label: string }[];
@@ -21,7 +21,7 @@ export default function TabNav({ tabs, activeTab, onTabChange }: TabNavProps) {
       <div className="mx-auto flex max-w-[90%] items-center justify-between px-[10px] py-5">
         {/* Logo - signature style */}
         <button
-          onClick={() => onTabChange("about")}
+          onClick={() => onTabChange("home")}
           className="font-signature text-2xl font-bold text-primary no-underline"
         >
           {t("hero.name")}
@@ -36,14 +36,8 @@ export default function TabNav({ tabs, activeTab, onTabChange }: TabNavProps) {
               className={`px-5 py-5 font-heading text-sm font-medium tracking-wide transition-colors duration-200 ${
                 activeTab === tab.key
                   ? "text-primary"
-                  : "text-text-light hover:text-text"
+                  : "text-text-light hover:bg-primary-light hover:text-text"
               }`}
-              onMouseEnter={(e) =>
-                (e.currentTarget.style.backgroundColor = "#A6E1FA")
-              }
-              onMouseLeave={(e) =>
-                (e.currentTarget.style.backgroundColor = "transparent")
-              }
             >
               {tab.label}
             </button>

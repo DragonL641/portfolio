@@ -2,7 +2,20 @@
 
 import { useTranslations } from "next-intl";
 import { motion } from "framer-motion";
-import { Icon } from "@iconify/react";
+import { Mail, Phone, MapPin, Mountain, ChefHat, Camera, BookOpen } from "lucide-react";
+
+const contactIconMap: Record<string, React.ComponentType<{ size?: number; className?: string }>> = {
+  "lucide:mail": Mail,
+  "lucide:phone": Phone,
+  "lucide:map-pin": MapPin,
+};
+
+const interestIconMap: Record<string, React.ComponentType<{ size?: number }>> = {
+  "lucide:mountain": Mountain,
+  "lucide:chef-hat": ChefHat,
+  "lucide:camera": Camera,
+  "lucide:book-open": BookOpen,
+};
 
 export default function AboutSection() {
   const t = useTranslations("about");
@@ -13,6 +26,12 @@ export default function AboutSection() {
     location: { label: string; value: string };
   };
   const interests = t.raw("interests") as { name: string; icon: string }[];
+
+  const contactItems = [
+    { value: contact.email.value, label: contact.email.label, icon: "lucide:mail", href: `mailto:${contact.email.value}` },
+    { value: contact.phone.value, label: contact.phone.label, icon: "lucide:phone", href: `tel:${contact.phone.value}` },
+    { value: contact.location.value, label: contact.location.label, icon: "lucide:map-pin", href: "#" },
+  ];
 
   return (
     <div className="mx-auto w-[90%] px-[10px] py-8">
@@ -49,24 +68,28 @@ export default function AboutSection() {
           animate={{ opacity: 1, x: 0 }}
           transition={{ duration: 0.6, delay: 0.3 }}
         >
-          <div className="rounded-[7px] border border-border p-5" style={{ boxShadow: "5px 5px 5px #d9dbdf" }}>
+          <div className="shadow-[5px_5px_5px_var(--color-card-shadow)] rounded-[7px] border border-border p-5">
             <div className="rounded-t-[7px] bg-primary px-3 py-2.5">
-              <span className="text-sm font-medium text-white">Get in Touch</span>
+              <span className="text-sm font-medium text-white">{t("contactTitle")}</span>
             </div>
             <div className="mt-4 space-y-4">
-              {[
-                { ...contact.email, icon: "lucide:mail", href: `mailto:${contact.email.value}` },
-                { ...contact.phone, icon: "lucide:phone", href: `tel:${contact.phone.value}` },
-                { ...contact.location, icon: "lucide:map-pin", href: "#" },
-              ].map((item) => (
-                <a key={item.label} href={item.href} className="flex items-center gap-3 transition-colors hover:text-primary">
-                  <Icon icon={item.icon} width={18} className="text-text-light" />
-                  <div>
-                    <span className="text-xs text-text-light">{item.label}: </span>
-                    <span className="text-sm font-medium">{item.value}</span>
-                  </div>
-                </a>
-              ))}
+              {contactItems.map((item) => {
+                const IconComp = contactIconMap[item.icon];
+                const inner = (
+                  <>
+                    {IconComp && <IconComp size={18} className="text-text-light" />}
+                    <div>
+                      <span className="text-xs text-text-light">{item.label}: </span>
+                      <span className="text-sm font-medium">{item.value}</span>
+                    </div>
+                  </>
+                );
+                return item.href === "#" ? (
+                  <div key={item.label} className="flex items-center gap-3">{inner}</div>
+                ) : (
+                  <a key={item.label} href={item.href} className="flex items-center gap-3 transition-colors hover:text-primary">{inner}</a>
+                );
+              })}
             </div>
           </div>
         </motion.div>
@@ -79,14 +102,17 @@ export default function AboutSection() {
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.6, delay: 0.5 }}
       >
-        <p className="mb-3 text-lg font-medium text-primary">+ Interests</p>
+        <p className="mb-3 text-lg font-medium text-primary">+ {t("interestsTitle")}</p>
         <div className="flex flex-wrap gap-3">
-          {interests.map((interest) => (
-            <span key={interest.name} className="inline-flex items-center gap-2 rounded-full border border-border px-4 py-2 text-sm transition-colors hover:border-primary hover:text-primary">
-              <Icon icon={interest.icon} width={16} />
-              {interest.name}
-            </span>
-          ))}
+          {interests.map((interest) => {
+            const IconComp = interestIconMap[interest.icon];
+            return (
+              <span key={interest.name} className="inline-flex items-center gap-2 rounded-full border border-border px-4 py-2 text-sm transition-colors hover:border-primary hover:text-primary">
+                {IconComp && <IconComp size={16} />}
+                {interest.name}
+              </span>
+            );
+          })}
         </div>
       </motion.div>
     </div>

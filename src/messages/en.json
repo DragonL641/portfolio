@@ -4,24 +4,22 @@
     "description": "Full-stack developer personal resume website"
   },
   "tabs": {
-    "about": "About",
+    "home": "Home",
+    "education": "Education",
     "experience": "Experience",
-    "skills": "Skills",
     "projects": "Projects",
-    "education": "Education"
+    "skills": "Skills"
   },
   "hero": {
     "greeting": "Hi all, I am",
     "name": "John Doe",
-    "role": "Full-Stack Developer",
     "subtitle": "A passionate full-stack developer with 5+ years of experience in building scalable web applications.",
-    "resumeLink": "/resume.pdf",
+    "resumeLink": "/resume.zip",
     "resumeLabel": "Download Resume"
   },
   "about": {
     "eyebrow": "About Me",
     "title": "About",
-    "titleLine2": "Me",
     "bioParagraphs": [
       "A passionate full-stack developer with 5+ years of experience in building scalable web applications. Specialized in React, Node.js, and cloud technologies.",
       "Dedicated to creating elegant solutions that bridge the gap between design and technology."
@@ -31,6 +29,8 @@
       "phone": { "label": "PHONE", "value": "+86 138-0000-0000" },
       "location": { "label": "LOCATION", "value": "Beijing, China" }
     },
+    "contactTitle": "Get in Touch",
+    "interestsTitle": "Interests",
     "interests": [
       { "name": "Hiking", "icon": "lucide:mountain" },
       { "name": "Cooking", "icon": "lucide:chef-hat" },
@@ -93,6 +93,7 @@
         ]
       }
     ],
+    "languagesTitle": "Languages",
     "languages": [
       { "name": "English", "level": "Fluent" },
       { "name": "Mandarin", "level": "Native" },
@@ -109,27 +110,13 @@
   },
   "projects": {
     "title": "Projects",
+    "viewProject": "View Project",
     "items": [
       {
-        "title": "E-Commerce Platform",
-        "description": "A full-featured online shopping platform with real-time inventory management, payment processing, and analytics dashboard.",
-        "tags": ["React", "Node.js", "MongoDB"],
-        "image": "/images/project-ecommerce.jpg",
-        "link": "#"
-      },
-      {
-        "title": "Task Management System",
-        "description": "Real-time collaborative task management with Kanban boards, team analytics, and automated workflow triggers.",
-        "tags": ["Vue.js", "Firebase", "Tailwind"],
-        "image": "/images/project-task.jpg",
-        "link": "#"
-      },
-      {
-        "title": "AI Chat Assistant",
-        "description": "An intelligent chatbot powered by LLM with context-aware responses and multi-turn conversations.",
-        "tags": ["Python", "OpenAI", "FastAPI"],
-        "image": "/images/project-ai-chat.jpg",
-        "link": "#"
+        "title": "SkillPanel",
+        "description": "A lightweight Web UI for managing Claude Code skills. Browse custom skills with enable/disable toggle, view plugin skills, and trigger AI-powered skill analysis.",
+        "tags": ["TypeScript", "React", "Express", "Vite", "Tailwind CSS"],
+        "link": "https://github.com/DragonL641/SkillPanel"
       }
     ]
   },

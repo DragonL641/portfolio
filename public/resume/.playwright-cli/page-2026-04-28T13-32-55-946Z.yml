@@ -1,0 +1,88 @@
+- generic [active] [ref=e1]:
+  - button "Open Next.js Dev Tools" [ref=e86] [cursor=pointer]:
+    - img [ref=e87]
+  - alert [ref=e105]
+  - navigation [ref=e148]:
+    - generic [ref=e149]:
+      - button "John Doe" [ref=e150]
+      - generic [ref=e151]:
+        - button "Home" [ref=e152]
+        - button "Education" [ref=e153]
+        - button "Experience" [ref=e154]
+        - button "Projects" [ref=e155]
+        - button "Skills" [ref=e156]
+        - generic [ref=e157]:
+          - button "中文" [ref=e158]
+          - button "EN" [ref=e159]
+  - generic [ref=e161]:
+    - img "Profile" [ref=e163]
+    - generic [ref=e164]:
+      - text: Hi all, I am
+      - text: John Doe
+      - paragraph [ref=e165]: A passionate full-stack developer with 5+ years of experience in building scalable web applications.
+      - generic [ref=e166]:
+        - link "GitHub" [ref=e167] [cursor=pointer]:
+          - /url: https://github.com
+          - img [ref=e168]
+          - text: GitHub
+        - link "LinkedIn" [ref=e172] [cursor=pointer]:
+          - /url: https://linkedin.com
+          - img [ref=e173]
+          - text: LinkedIn
+        - link "Twitter" [ref=e177] [cursor=pointer]:
+          - /url: https://twitter.com
+          - img [ref=e178]
+          - text: Twitter
+        - link "Email" [ref=e180] [cursor=pointer]:
+          - /url: mailto:john@example.com
+          - img [ref=e181]
+          - text: Email
+      - link "Download Resume" [ref=e186] [cursor=pointer]:
+        - /url: /resume.zip
+        - img [ref=e187]
+        - text: Download Resume
+  - generic [ref=e192]:
+    - generic [ref=e193]:
+      - paragraph [ref=e194]: About
+      - paragraph [ref=e195]: About Me
+    - generic [ref=e196]:
+      - generic [ref=e197]:
+        - paragraph [ref=e198]: A passionate full-stack developer with 5+ years of experience in building scalable web applications. Specialized in React, Node.js, and cloud technologies.
+        - paragraph [ref=e199]: Dedicated to creating elegant solutions that bridge the gap between design and technology.
+      - generic [ref=e201]:
+        - generic [ref=e202]: Get in Touch
+        - generic [ref=e203]:
+          - 'link "EMAIL: john@example.com" [ref=e204] [cursor=pointer]':
+            - /url: mailto:john@example.com
+            - img [ref=e205]
+            - generic [ref=e208]:
+              - generic [ref=e209]: "EMAIL:"
+              - text: john@example.com
+          - 'link "PHONE: +86 138-0000-0000" [ref=e210] [cursor=pointer]':
+            - /url: tel:+86 138-0000-0000
+            - img [ref=e211]
+            - generic [ref=e213]:
+              - generic [ref=e214]: "PHONE:"
+              - text: +86 138-0000-0000
+          - generic [ref=e215]:
+            - img [ref=e216]
+            - generic [ref=e219]:
+              - generic [ref=e220]: "LOCATION:"
+              - text: Beijing, China
+    - generic [ref=e221]:
+      - paragraph [ref=e222]: + Interests
+      - generic [ref=e223]:
+        - generic [ref=e224]:
+          - img [ref=e225]
+          - text: Hiking
+        - generic [ref=e227]:
+          - img [ref=e228]
+          - text: Cooking
+        - generic [ref=e231]:
+          - img [ref=e232]
+          - text: Photography
+        - generic [ref=e235]:
+          - img [ref=e236]
+          - text: Reading
+  - contentinfo [ref=e239]:
+    - paragraph [ref=e240]: © 2024 John Doe. All rights reserved.
