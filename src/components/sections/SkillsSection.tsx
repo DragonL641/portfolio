@@ -3,7 +3,8 @@
 import { useTranslations } from "next-intl";
 import { motion } from "framer-motion";
 import { Icon } from "@iconify/react";
-import { Monitor, Server, Wrench, Award } from "lucide-react";
+import { Monitor, Server, Wrench } from "lucide-react";
+import { Badge } from "@/components/ui/badge";
 
 export default function SkillsSection() {
   const t = useTranslations("skills");
@@ -12,9 +13,9 @@ export default function SkillsSection() {
     items: { name: string; icon: string }[];
   }[];
   const languages = t.raw("languages") as { name: string; level: string }[];
-  const certifications = t.raw("certifications") as {
+  const languageScores = t.raw("languageScores") as {
     title: string;
-    items: { name: string; org: string; year: string; logo: string }[];
+    items: { name: string; score: string }[];
   };
 
   return (
@@ -38,7 +39,6 @@ export default function SkillsSection() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5, delay: ci * 0.15 }}
         >
-          {/* Icon/illustration side */}
           <div className={`flex-1 ${ci % 2 === 1 ? "md:order-2" : ""}`}>
             <div className="flex items-center justify-center">
               <div className="flex h-32 w-32 items-center justify-center rounded-2xl bg-primary/10">
@@ -49,7 +49,6 @@ export default function SkillsSection() {
             </div>
           </div>
 
-          {/* Skills list side */}
           <div className={`ml-0 flex-1 md:ml-[50px] ${ci % 2 === 1 ? "md:order-1 md:ml-0 md:mr-[50px]" : ""}`}>
             <p className="font-heading text-[30px] font-medium">{category.title}</p>
             <div className="mt-3 flex flex-wrap gap-2">
@@ -85,33 +84,22 @@ export default function SkillsSection() {
         </div>
       </motion.div>
 
-      {/* Certifications */}
+      {/* Language Scores */}
       <motion.div
         className="mt-12"
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.6, delay: 0.4 }}
       >
-        <p className="mb-6 text-lg font-medium text-primary">+ {certifications.title}</p>
-        <div className="flex flex-wrap gap-4">
-          {certifications.items.map((cert, i) => (
+        <p className="mb-4 text-lg font-medium text-primary">+ {languageScores.title}</p>
+        <div className="flex flex-wrap gap-3">
+          {languageScores.items.map((item, i) => (
             <div
               key={i}
-              className="shadow-[5px_5px_5px_var(--color-card-shadow)] group relative mb-[30px] w-full overflow-hidden rounded-[5px] border border-border text-center md:w-[30%]"
+              className="flex items-center gap-2 rounded-lg border border-border px-5 py-3 shadow-[3px_3px_3px_var(--color-card-shadow)]"
             >
-              {/* Logo area */}
-              <div className="flex items-center justify-center py-3">
-                <div className="flex h-[80px] w-[80px] items-center justify-center rounded-full bg-primary/10">
-                  <Award size={32} className="text-primary" />
-                </div>
-              </div>
-              {/* Text */}
-              <p className="px-2.5 font-heading text-xl font-medium">{cert.name}</p>
-              <p className="px-2.5 pb-4 text-lg text-gray">{cert.org}</p>
-              {/* Hover overlay */}
-              <div className="absolute inset-0 flex items-center justify-center bg-black/70 opacity-0 transition-opacity duration-300 group-hover:opacity-100">
-                <p className="text-sm font-medium uppercase tracking-widest text-white">{cert.year}</p>
-              </div>
+              <span className="text-sm font-medium">{item.name}</span>
+              <Badge>{item.score}</Badge>
             </div>
           ))}
         </div>
