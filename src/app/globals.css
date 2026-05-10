@@ -2,28 +2,26 @@
 @import "tw-animate-css";
 @import "shadcn/tailwind.css";
 
-@custom-variant dark (&:is(.dark *));
-
-@theme inline {
-  /* blueTheme from masterPortfolio */
-  --color-background: #EDF9FE;
-  --color-background-alt: #D4F0FC;
-  --color-text: #001C55;
-  --color-text-light: #868e96;
-  --color-text-inverse: #FFFFFF;
-  --color-primary: #0E6BA8;
-  --color-primary-dark: #00072D;
-  --color-primary-light: #A6E1FA;
-  --color-accent: #A6E1FA;
-  --color-accent-dim: #0E6BA8;
-  --color-highlight: #A6E1FA;
-  --color-border: #d9dbdf;
-  --color-border-subtle: #d9dbdf;
-  --color-surface-primary: #EDF9FE;
-  --color-surface-inverse: #00072D;
-  --color-gray: #868e96;
-  --color-gray-dark: #001C55;
-  --color-card-shadow: #d9dbdf;
+@theme {
+  /* Notion-inspired warm neutral palette */
+  --color-background: #ffffff;
+  --color-background-alt: #f6f5f4;
+  --color-text: rgba(0, 0, 0, 0.95);
+  --color-text-light: #615d59;
+  --color-text-inverse: #ffffff;
+  --color-primary: #0075de;
+  --color-primary-dark: #213183;
+  --color-primary-light: #62aef0;
+  --color-accent: #f2f9ff;
+  --color-accent-dim: #0075de;
+  --color-highlight: #f2f9ff;
+  --color-border: rgba(0, 0, 0, 0.1);
+  --color-border-subtle: rgba(0, 0, 0, 0.06);
+  --color-surface-primary: #ffffff;
+  --color-surface-inverse: #31302e;
+  --color-gray: #a39e98;
+  --color-gray-dark: #615d59;
+  --color-card-shadow: rgba(0, 0, 0, 0.04);
 
   --font-heading: "Inter", "Noto Sans SC", "Noto Sans KR", sans-serif;
   --font-body: "Inter", "Noto Sans SC", "Noto Sans KR", sans-serif;
@@ -66,7 +64,7 @@
 }
 
 html {
-  scroll-behavior: smooth;
+  scroll-behavior: auto;
 }
 
 body {
@@ -78,18 +76,13 @@ body {
   background: var(--color-background);
   color: var(--color-text);
   font-family: var(--font-body);
-  font-size: 19px;
-  line-height: 23px;
+  font-size: 16px;
+  line-height: 1.5;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-@media (max-width: 1380px) {
-  body {
-    font-size: 16px;
-    line-height: normal;
-  }
-}
+
 
 * {
   scrollbar-width: thin;
@@ -97,76 +90,50 @@ body {
 }
 
 :root {
-  --background: oklch(1 0 0);
-  --foreground: oklch(0.145 0 0);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.145 0 0);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.145 0 0);
-  --primary: oklch(0.205 0 0);
-  --primary-foreground: oklch(0.985 0 0);
-  --secondary: oklch(0.97 0 0);
-  --secondary-foreground: oklch(0.205 0 0);
-  --muted: oklch(0.97 0 0);
-  --muted-foreground: oklch(0.556 0 0);
-  --accent: oklch(0.97 0 0);
-  --accent-foreground: oklch(0.205 0 0);
+  --background: #ffffff;
+  --foreground: rgba(0, 0, 0, 0.95);
+  --card: #ffffff;
+  --card-foreground: rgba(0, 0, 0, 0.95);
+  --popover: #ffffff;
+  --popover-foreground: rgba(0, 0, 0, 0.95);
+  --primary: #0075de;
+  --primary-foreground: #ffffff;
+  --secondary: #f6f5f4;
+  --secondary-foreground: #31302e;
+  --muted: #f6f5f4;
+  --muted-foreground: #615d59;
+  --accent: #f2f9ff;
+  --accent-foreground: #0075de;
   --destructive: oklch(0.577 0.245 27.325);
-  --border: oklch(0.922 0 0);
-  --input: oklch(0.922 0 0);
-  --ring: oklch(0.708 0 0);
-  --chart-1: oklch(0.87 0 0);
-  --chart-2: oklch(0.556 0 0);
-  --chart-3: oklch(0.439 0 0);
-  --chart-4: oklch(0.371 0 0);
-  --chart-5: oklch(0.269 0 0);
+  --border: rgba(0, 0, 0, 0.1);
+  --input: rgba(0, 0, 0, 0.1);
+  --ring: #097fe8;
+  --chart-1: #0075de;
+  --chart-2: #615d59;
+  --chart-3: #a39e98;
+  --chart-4: #2a9d99;
+  --chart-5: #213183;
   --radius: 0.625rem;
-  --sidebar: oklch(0.985 0 0);
-  --sidebar-foreground: oklch(0.145 0 0);
-  --sidebar-primary: oklch(0.205 0 0);
-  --sidebar-primary-foreground: oklch(0.985 0 0);
-  --sidebar-accent: oklch(0.97 0 0);
-  --sidebar-accent-foreground: oklch(0.205 0 0);
-  --sidebar-border: oklch(0.922 0 0);
-  --sidebar-ring: oklch(0.708 0 0);
-}
+  --sidebar: #ffffff;
+  --sidebar-foreground: rgba(0, 0, 0, 0.95);
+  --sidebar-primary: #0075de;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #f6f5f4;
+  --sidebar-accent-foreground: #31302e;
+  --sidebar-border: rgba(0, 0, 0, 0.1);
+  --sidebar-ring: #097fe8;
 
-.dark {
-  --background: oklch(0.145 0 0);
-  --foreground: oklch(0.985 0 0);
-  --card: oklch(0.205 0 0);
-  --card-foreground: oklch(0.985 0 0);
-  --popover: oklch(0.205 0 0);
-  --popover-foreground: oklch(0.985 0 0);
-  --primary: oklch(0.922 0 0);
-  --primary-foreground: oklch(0.205 0 0);
-  --secondary: oklch(0.269 0 0);
-  --secondary-foreground: oklch(0.985 0 0);
-  --muted: oklch(0.269 0 0);
-  --muted-foreground: oklch(0.708 0 0);
-  --accent: oklch(0.269 0 0);
-  --accent-foreground: oklch(0.985 0 0);
-  --destructive: oklch(0.704 0.191 22.216);
-  --border: oklch(1 0 0 / 10%);
-  --input: oklch(1 0 0 / 15%);
-  --ring: oklch(0.556 0 0);
-  --chart-1: oklch(0.87 0 0);
-  --chart-2: oklch(0.556 0 0);
-  --chart-3: oklch(0.439 0 0);
-  --chart-4: oklch(0.371 0 0);
-  --chart-5: oklch(0.269 0 0);
-  --sidebar: oklch(0.205 0 0);
-  --sidebar-foreground: oklch(0.985 0 0);
-  --sidebar-primary: oklch(0.488 0.243 264.376);
-  --sidebar-primary-foreground: oklch(0.985 0 0);
-  --sidebar-accent: oklch(0.269 0 0);
-  --sidebar-accent-foreground: oklch(0.985 0 0);
-  --sidebar-border: oklch(1 0 0 / 10%);
-  --sidebar-ring: oklch(0.556 0 0);
+  /* Notion-style shadows */
+  --shadow-card: rgba(0, 0, 0, 0.04) 0px 4px 18px, rgba(0, 0, 0, 0.027) 0px 2.025px 7.84688px, rgba(0, 0, 0, 0.02) 0px 0.8px 2.925px, rgba(0, 0, 0, 0.01) 0px 0.175px 1.04062px;
+  --shadow-deep: rgba(0, 0, 0, 0.01) 0px 1px 3px, rgba(0, 0, 0, 0.02) 0px 3px 7px, rgba(0, 0, 0, 0.02) 0px 7px 15px, rgba(0, 0, 0, 0.04) 0px 14px 28px, rgba(0, 0, 0, 0.05) 0px 23px 52px;
 }
 
 @layer base {
   * {
     @apply border-border outline-ring/50;
+  }
+
+  .heading-display {
+    font-feature-settings: "lnum", "locl";
   }
 }

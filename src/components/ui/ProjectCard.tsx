@@ -1,6 +1,6 @@
 "use client";
 
-import { motion } from "framer-motion";
+import { motion } from "motion/react";
 import { FolderGit2, ExternalLink } from "lucide-react";
 
 interface ProjectCardProps {
@@ -32,24 +32,25 @@ export default function ProjectCard({
   return (
     <Wrapper {...wrapperProps}>
       <motion.div
-        className="shadow-[5px_5px_5px_var(--color-card-shadow)] w-full rounded-[7px] border-b border-l border-r border-border"
+        className="w-full rounded-xl border border-border shadow-[var(--shadow-card)] transition-shadow duration-300 hover:shadow-[var(--shadow-deep)]"
         initial={{ opacity: 0, x: offsetX }}
-        animate={{ opacity: 1, x: 0 }}
+        whileInView={{ opacity: 1, x: 0 }}
+        viewport={{ once: true }}
         transition={{ duration: 0.6, delay: animationDelay }}
       >
         {/* Header bar */}
         <div
-          className="bg-primary/47 flex items-center justify-between rounded-t-[7px] px-4 py-3"
+          className="flex items-center justify-between rounded-t-xl bg-primary/5 px-4 py-3"
         >
           <div className="flex items-center gap-2">
-            <FolderGit2 size={20} className="text-primary-dark" />
-            <p className="font-heading text-[23px] font-medium">{title}</p>
+            <FolderGit2 size={20} className="text-primary" />
+            <p className="heading-display font-heading text-[22px] font-bold tracking-[-0.25px]">{title}</p>
           </div>
           <div className="flex flex-wrap justify-end gap-1.5">
             {tags.map((tag, i) => (
               <span
                 key={i}
-                className="rounded-full bg-white/60 px-2.5 py-0.5 text-[13px] font-medium text-primary-dark"
+                className="rounded-full bg-accent px-2.5 py-0.5 text-xs font-semibold tracking-[0.125px] text-primary"
               >
                 {tag}
               </span>
@@ -62,7 +63,7 @@ export default function ProjectCard({
           <p className="text-base leading-relaxed text-text-light">{description}</p>
           {link && link !== "#" && (
             <span
-              className="mt-3 inline-flex items-center gap-1.5 rounded-[7px] bg-primary/50 px-3 py-2 text-sm font-heading text-text transition-colors hover:bg-primary/70"
+              className="mt-3 inline-flex items-center gap-1.5 rounded-md bg-primary/10 px-3 py-2 text-sm font-heading text-primary transition-colors hover:bg-primary/20"
             >
               <ExternalLink size={14} />
               {linkLabel}

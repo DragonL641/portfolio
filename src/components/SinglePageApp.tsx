@@ -2,6 +2,7 @@
 
 import { useState, useRef } from "react";
 import { useTranslations } from "next-intl";
+import { AnimatePresence, motion } from "motion/react";
 import Hero from "@/components/sections/Hero";
 import TabNav from "@/components/sections/TabNav";
 import AboutSection from "@/components/sections/AboutSection";
@@ -39,18 +40,40 @@ export default function SinglePageApp() {
       <TabNav tabs={tabs} activeTab={activeTab} onTabChange={handleTabChange} />
       <Hero />
       <div ref={contentRef} className="min-h-[60vh]">
-        {activeTab === "home" && (
-          <>
-            <AboutSection />
-            <ShowcaseSection />
-          </>
-        )}
-        {activeTab === "experience" && <ExperienceSection />}
-        {activeTab === "skills" && <SkillsSection />}
-        {activeTab === "projects" && <ProjectsSection />}
-        {activeTab === "education" && <EducationSection />}
+        <AnimatePresence mode="wait">
+          <motion.div
+            key={activeTab}
+            initial={{ opacity: 0, y: 12 }}
+            animate={{ opacity: 1, y: 0 }}
+            exit={{ opacity: 0, y: -12 }}
+            transition={{ duration: 0.3 }}
+          >
+            {activeTab === "home" && (
+              <>
+                <div className="bg-background-alt">
+                  <AboutSection />
+                </div>
+                <ShowcaseSection />
+              </>
+            )}
+            {activeTab === "experience" && (
+              <div className="bg-background-alt">
+                <ExperienceSection />
+              </div>
+            )}
+            {activeTab === "skills" && <SkillsSection />}
+            {activeTab === "projects" && (
+              <div className="bg-background-alt">
+                <ProjectsSection />
+              </div>
+            )}
+            {activeTab === "education" && <EducationSection />}
+          </motion.div>
+        </AnimatePresence>
       </div>
-      <FooterSection />
+      <div className="bg-background-alt">
+        <FooterSection />
+      </div>
     </>
   );
 }

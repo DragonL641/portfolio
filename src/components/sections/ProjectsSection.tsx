@@ -1,7 +1,7 @@
 "use client";
 
 import { useTranslations } from "next-intl";
-import { motion } from "framer-motion";
+import { motion } from "motion/react";
 import ProjectCard from "@/components/ui/ProjectCard";
 
 export default function ProjectsSection() {
@@ -14,18 +14,19 @@ export default function ProjectsSection() {
   }[];
 
   return (
-    <div className="mx-auto w-[90%] px-[10px] py-8">
+    <div className="mx-auto max-w-[1200px] px-6 py-16 md:py-20">
       <motion.div
         initial={{ opacity: 0, y: 30 }}
-        animate={{ opacity: 1, y: 0 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        viewport={{ once: true }}
         transition={{ duration: 0.6 }}
       >
-        <p className="text-center font-heading text-[56px] font-normal leading-tight" style={{ marginTop: 80 }}>
+        <h2 className="heading-display text-center font-heading text-[48px] font-bold leading-tight tracking-[-1.5px] text-text">
           {t("title")}
-        </p>
+        </h2>
       </motion.div>
 
-      <div className="mt-10 space-y-8">
+      <div className="mt-12 space-y-8">
         {items.map((project, i) => (
           <ProjectCard
             key={i}

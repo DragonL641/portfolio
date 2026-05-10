@@ -1,7 +1,7 @@
 "use client";
 
 import { useTranslations } from "next-intl";
-import { motion } from "framer-motion";
+import { motion } from "motion/react";
 import { Icon } from "@iconify/react";
 import { Monitor, Server, Wrench } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
@@ -19,25 +19,27 @@ export default function SkillsSection() {
   };
 
   return (
-    <div className="mx-auto w-[90%] px-[10px] py-8">
+    <div className="mx-auto max-w-[1200px] px-6 py-16 md:py-20">
       <motion.div
         initial={{ opacity: 0, y: 30 }}
-        animate={{ opacity: 1, y: 0 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        viewport={{ once: true }}
         transition={{ duration: 0.6 }}
       >
-        <p className="text-center font-heading text-[60px] font-normal leading-tight">
+        <h2 className="heading-display text-center font-heading text-[48px] font-bold leading-tight tracking-[-1.5px] text-text">
           {t("title")}
-        </p>
+        </h2>
       </motion.div>
 
       {/* Skill sections - alternating layout */}
       {techSkills.map((category, ci) => (
         <motion.div
           key={ci}
-          className="mt-10 flex flex-col items-center gap-4 md:flex-row"
+          className="mt-12 flex flex-col items-center gap-6 md:flex-row"
           initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.5, delay: ci * 0.15 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.5, delay: ci * 0.1 }}
         >
           <div className={`flex-1 ${ci % 2 === 1 ? "md:order-2" : ""}`}>
             <div className="flex items-center justify-center">
@@ -50,7 +52,7 @@ export default function SkillsSection() {
           </div>
 
           <div className={`ml-0 flex-1 md:ml-[50px] ${ci % 2 === 1 ? "md:order-1 md:ml-0 md:mr-[50px]" : ""}`}>
-            <p className="font-heading text-[30px] font-medium">{category.title}</p>
+            <p className="heading-display font-heading text-[26px] font-bold tracking-[-0.625px]">{category.title}</p>
             <div className="mt-3 flex flex-wrap gap-2">
               {category.items.map((skill, si) => (
                 <span
@@ -68,12 +70,13 @@ export default function SkillsSection() {
 
       {/* Languages */}
       <motion.div
-        className="mt-12"
+        className="mt-14"
         initial={{ opacity: 0, y: 20 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.6, delay: 0.3 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        viewport={{ once: true }}
+        transition={{ duration: 0.6, delay: 0.2 }}
       >
-        <p className="mb-4 text-lg font-medium text-primary">+ {t("languagesTitle")}</p>
+        <p className="mb-4 text-lg font-semibold text-primary">+ {t("languagesTitle")}</p>
         <div className="flex flex-wrap gap-4">
           {languages.map((lang, i) => (
             <div key={i} className="flex items-center gap-2 rounded border border-border px-4 py-2">
@@ -86,17 +89,18 @@ export default function SkillsSection() {
 
       {/* Language Scores */}
       <motion.div
-        className="mt-12"
+        className="mt-10"
         initial={{ opacity: 0, y: 20 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.6, delay: 0.4 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        viewport={{ once: true }}
+        transition={{ duration: 0.6, delay: 0.3 }}
       >
-        <p className="mb-4 text-lg font-medium text-primary">+ {languageScores.title}</p>
+        <p className="mb-4 text-lg font-semibold text-primary">+ {languageScores.title}</p>
         <div className="flex flex-wrap gap-3">
           {languageScores.items.map((item, i) => (
             <div
               key={i}
-              className="flex items-center gap-2 rounded-lg border border-border px-5 py-3 shadow-[3px_3px_3px_var(--color-card-shadow)]"
+              className="flex items-center gap-2 rounded-lg border border-border px-5 py-3 shadow-[var(--shadow-card)]"
             >
               <span className="text-sm font-medium">{item.name}</span>
               <Badge>{item.score}</Badge>

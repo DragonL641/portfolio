@@ -1,11 +1,11 @@
 "use client";
 
 import { useTranslations } from "next-intl";
-import { motion } from "framer-motion";
+import { motion } from "motion/react";
 import { Icon } from "@iconify/react";
 import { Download } from "lucide-react";
 import Image from "next/image";
-import { Button, buttonVariants } from "@/components/ui/button";
+import { buttonVariants } from "@/components/ui/button";
 
 export default function Hero() {
   const t = useTranslations();
@@ -13,9 +13,9 @@ export default function Hero() {
   const socialLinks = t.raw("socialLinks") as { name: string; url: string; icon: string }[];
 
   return (
-    <div className="mx-auto w-[90%] px-[10px] pt-8 pb-4">
+    <div className="mx-auto max-w-[1200px] px-6 pt-16 pb-8 md:pt-24 md:pb-12">
       <motion.div
-        className="flex flex-col gap-8 md:flex-row md:items-center"
+        className="flex flex-col gap-10 md:flex-row md:items-center"
         initial={{ opacity: 0, y: 40 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.8 }}
@@ -38,30 +38,31 @@ export default function Hero() {
 
         {/* Right: Text */}
         <div className="flex-1 text-center md:text-left">
-          <span className="text-[30px] font-medium text-text-light">
+          <span className="text-xl font-medium text-text-light md:text-2xl">
             {t("hero.greeting")}
           </span>
           <br />
           <span
-            className="font-signature text-[40px] leading-none text-text md:text-[70px]"
+            className="font-signature text-[40px] leading-none text-text tracking-[-0.03em] md:text-[64px]"
             style={{ lineHeight: 1.1 }}
           >
             {t("hero.name")}
           </span>
           <br />
-          <p className="mt-2 text-[20px] font-medium leading-tight text-text md:text-[40px] md:leading-[40px]">
+          <p className="heading-display mt-3 text-xl font-semibold leading-tight tracking-[-0.5px] text-text md:text-[32px] md:leading-[1.2]">
             {t("hero.subtitle")}
           </p>
 
           {/* Social buttons */}
-          <div className="mt-5 flex flex-wrap justify-center gap-3 md:justify-start">
+          <div className="mt-6 flex flex-wrap justify-center gap-3 md:justify-start">
             {socialLinks.map((link) => (
               <a
                 key={link.name}
                 href={link.url}
                 target="_blank"
                 rel="noopener noreferrer"
-                className={buttonVariants({ variant: "outline", size: "sm" })}
+                aria-label={link.name}
+                className="inline-flex items-center gap-1.5 rounded-md px-3 py-1.5 text-sm font-medium text-text-light transition-colors hover:bg-background-alt hover:text-text"
               >
                 <Icon icon={link.icon} width={18} />
                 {link.name}

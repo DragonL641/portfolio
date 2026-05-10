@@ -10,3 +10,6 @@ out/
 public/resume.zip
 /.claude/
 /.git/
+/docs/superpowers/
+/.qoder/
+/docs/interview-qa.md

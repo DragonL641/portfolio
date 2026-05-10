@@ -1,7 +1,7 @@
 "use client";
 
 import { useTranslations } from "next-intl";
-import { motion } from "framer-motion";
+import { motion } from "motion/react";
 import { Building2 } from "lucide-react";
 import CardWithLogo from "@/components/ui/CardWithLogo";
 
@@ -20,23 +20,23 @@ export default function ExperienceSection() {
   }[];
 
   return (
-    <div className="mx-auto w-[90%] px-[10px] py-8">
+    <div className="mx-auto max-w-[1200px] px-6 py-16 md:py-20">
       <motion.div
         initial={{ opacity: 0, y: 30 }}
-        animate={{ opacity: 1, y: 0 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        viewport={{ once: true }}
         transition={{ duration: 0.6 }}
       >
-        <p
-          className="text-center font-heading text-[56px] font-normal leading-tight"
-          style={{ marginTop: 80 }}
+        <h2
+          className="heading-display text-center font-heading text-[48px] font-bold leading-tight tracking-[-1.5px] text-text"
         >
           {t("title")}
-        </p>
+        </h2>
       </motion.div>
 
       {sections.map((section, si) => (
-        <div key={si} className="mt-10">
-          <p className="mb-6 text-center text-[30px] font-normal text-text-light">
+        <div key={si} className="mt-12">
+          <p className="mb-6 text-center text-[26px] font-bold tracking-[-0.625px] text-text-light">
             {section.title}
           </p>
 

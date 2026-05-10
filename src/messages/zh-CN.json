@@ -72,7 +72,7 @@
             "period": "2024 — 至今",
             "location": "",
             "description": "大型运营商网络维护平台核心开发者，累计贡献超过 5 万行代码。负责系统可靠性保障、CI/CD 流水线建设与安全漏洞响应。",
-            "logo": "/images/company/huawei.png"
+            "logo": "/portfolio/images/company/huawei.png"
           },
           {
             "company": "深信服",
@@ -80,7 +80,7 @@
             "period": "2023 — 2024",
             "location": "",
             "description": "网络安全产品市场推广与客户需求分析。",
-            "logo": "/images/company/sangfor.png"
+            "logo": "/portfolio/images/company/sangfor.png"
           }
         ]
       }
@@ -150,7 +150,7 @@
         "period": "2020 — 2023",
         "courses": "研究方向：可靠性工程与优化 | 发表 SCI 论文 1 篇",
         "honor": "SCI 论文",
-        "logo": "/images/university/nwpu.png"
+        "logo": "/portfolio/images/university/nwpu.png"
       },
       {
         "university": "陕西科技大学",
@@ -158,7 +158,7 @@
         "period": "2016 — 2020",
         "courses": "",
         "honor": "",
-        "logo": "/images/university/sust.png"
+        "logo": "/portfolio/images/university/sust.png"
       }
     ]
   },

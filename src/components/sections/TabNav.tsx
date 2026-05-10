@@ -17,8 +17,8 @@ export default function TabNav({ tabs, activeTab, onTabChange }: TabNavProps) {
   const [menuOpen, setMenuOpen] = useState(false);
 
   return (
-    <nav className="sticky top-0 z-50 border-b border-border bg-background/95 backdrop-blur-sm">
-      <div className="mx-auto flex max-w-[90%] items-center justify-between px-[10px] py-5">
+    <nav className="sticky top-0 z-50 border-b border-border bg-background/95 backdrop-blur-sm" role="navigation">
+      <div className="mx-auto flex max-w-[1200px] items-center justify-between px-6 py-4">
         {/* Logo - signature style */}
         <button
           onClick={() => onTabChange("home")}
@@ -28,15 +28,17 @@ export default function TabNav({ tabs, activeTab, onTabChange }: TabNavProps) {
         </button>
 
         {/* Right side: tabs + language switcher */}
-        <div className="hidden items-center gap-0 md:flex">
+        <div className="hidden items-center gap-0 md:flex" role="tablist">
           {tabs.map((tab) => (
             <button
               key={tab.key}
+              role="tab"
+              aria-selected={activeTab === tab.key}
               onClick={() => onTabChange(tab.key)}
-              className={`px-5 py-5 font-heading text-sm font-medium tracking-wide transition-colors duration-200 ${
+              className={`px-5 py-4 font-heading text-[15px] font-semibold tracking-wide transition-colors duration-200 ${
                 activeTab === tab.key
                   ? "text-primary"
-                  : "text-text-light hover:bg-primary-light hover:text-text"
+                  : "text-text-light hover:bg-background-alt hover:text-text"
               }`}
             >
               {tab.label}
@@ -46,25 +48,34 @@ export default function TabNav({ tabs, activeTab, onTabChange }: TabNavProps) {
         </div>
 
         {/* Mobile: hamburger */}
-        <input
-          type="checkbox"
-          id="menu-btn"
-          className="hidden"
-          checked={menuOpen}
-          onChange={() => setMenuOpen(!menuOpen)}
-        />
-        <label
-          htmlFor="menu-btn"
-          className="flex cursor-pointer items-center justify-center p-7 md:hidden"
+        <button
+          className="flex cursor-pointer items-center justify-center p-4 md:hidden"
+          onClick={() => setMenuOpen(!menuOpen)}
+          aria-label="Toggle menu"
+          aria-expanded={menuOpen}
         >
-          <span className="relative block h-[2px] w-[18px] bg-text transition-all duration-200 before:absolute before:left-0 before:top-[5px] before:block before:h-full before:w-full before:bg-text before:transition-all before:duration-200 after:absolute after:left-0 after:top-[-5px] after:block after:h-full after:w-full after:bg-text after:transition-all after:duration-200"
-            style={
-              menuOpen
-                ? { background: "transparent" }
-                : {}
-            }
-          />
-        </label>
+          <span
+            className="relative block h-[2px] w-[18px] transition-all duration-300"
+            style={menuOpen ? { background: "transparent" } : { background: "var(--color-text)" }}
+          >
+            <span
+              className="absolute left-0 block h-full w-full transition-all duration-300"
+              style={
+                menuOpen
+                  ? { top: 0, background: "var(--color-text)", transform: "rotate(45deg)" }
+                  : { top: "-5px", background: "var(--color-text)" }
+              }
+            />
+            <span
+              className="absolute left-0 block h-full w-full transition-all duration-300"
+              style={
+                menuOpen
+                  ? { top: 0, background: "var(--color-text)", transform: "rotate(-45deg)" }
+                  : { top: "5px", background: "var(--color-text)" }
+              }
+            />
+          </span>
+        </button>
       </div>
 
       {/* Mobile menu */}
@@ -77,7 +88,7 @@ export default function TabNav({ tabs, activeTab, onTabChange }: TabNavProps) {
                 onTabChange(tab.key);
                 setMenuOpen(false);
               }}
-              className={`block w-full py-5 text-left font-heading text-sm font-medium ${
+              className={`block w-full py-4 text-left font-heading text-[15px] font-semibold ${
                 activeTab === tab.key ? "text-primary" : "text-text-light"
               }`}
             >

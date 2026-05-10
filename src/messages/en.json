@@ -72,7 +72,7 @@
             "period": "2024 — Present",
             "location": "",
             "description": "Core developer on a large-scale carrier network maintenance platform, contributing 50k+ lines of code. Responsible for system reliability assurance, CI/CD pipeline development, and security vulnerability response.",
-            "logo": "/images/company/huawei.png"
+            "logo": "/portfolio/images/company/huawei.png"
           },
           {
             "company": "Sangfor",
@@ -80,7 +80,7 @@
             "period": "2023 — 2024",
             "location": "",
             "description": "Cybersecurity product marketing and customer needs analysis.",
-            "logo": "/images/company/sangfor.png"
+            "logo": "/portfolio/images/company/sangfor.png"
           }
         ]
       }
@@ -150,7 +150,7 @@
         "period": "2020 — 2023",
         "courses": "Research: Reliability Engineering & Optimization | Published 1 SCI paper",
         "honor": "SCI Publication",
-        "logo": "/images/university/nwpu.png"
+        "logo": "/portfolio/images/university/nwpu.png"
       },
       {
         "university": "Shaanxi University of Science and Technology",
@@ -158,7 +158,7 @@
         "period": "2016 — 2020",
         "courses": "",
         "honor": "",
-        "logo": "/images/university/sust.png"
+        "logo": "/portfolio/images/university/sust.png"
       }
     ]
   },

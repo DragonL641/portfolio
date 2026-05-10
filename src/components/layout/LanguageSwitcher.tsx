@@ -15,14 +15,14 @@ export default function LanguageSwitcher() {
   };
 
   return (
-    <div className="flex items-center gap-1 rounded-2xl bg-background-alt p-1">
+    <div className="flex items-center gap-0.5 rounded-2xl bg-background-alt p-1">
       {routing.locales.map((loc) => (
         <button
           key={loc}
           onClick={() => switchLocale(loc)}
           className={`flex h-7 w-9 items-center justify-center rounded-xl text-xs font-semibold transition-colors ${
             locale === loc
-              ? "bg-primary-dark text-text-inverse"
+              ? "bg-primary text-text-inverse"
               : "text-text-light hover:text-text"
           }`}
         >

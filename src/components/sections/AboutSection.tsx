@@ -1,7 +1,7 @@
 "use client";
 
 import { useTranslations } from "next-intl";
-import { motion } from "framer-motion";
+import { motion } from "motion/react";
 import { Mail, Phone, MapPin } from "lucide-react";
 
 const contactIconMap: Record<string, React.ComponentType<{ size?: number; className?: string }>> = {
@@ -25,24 +25,26 @@ export default function AboutSection() {
   ];
 
   return (
-    <div className="mx-auto w-[90%] px-[10px] py-8">
+    <div className="mx-auto max-w-[1200px] px-6 py-16 md:py-20">
       <motion.div
         initial={{ opacity: 0, y: 30 }}
-        animate={{ opacity: 1, y: 0 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        viewport={{ once: true }}
         transition={{ duration: 0.6 }}
       >
-        <p className="font-heading text-[56px] font-normal leading-tight text-text">
+        <h2 className="heading-display font-heading text-[48px] font-bold leading-tight tracking-[-1.5px] text-text">
           {t("title")}
-        </p>
-        <p className="mt-2 text-xl font-medium text-primary">{t("eyebrow")}</p>
+        </h2>
+        <p className="mt-2 text-lg font-semibold text-primary">{t("eyebrow")}</p>
       </motion.div>
 
-      <div className="mt-8 flex flex-col gap-10 md:flex-row">
+      <div className="mt-10 flex flex-col gap-10 md:flex-row">
         {/* Bio */}
         <motion.div
           className="flex-1"
           initial={{ opacity: 0, x: -30 }}
-          animate={{ opacity: 1, x: 0 }}
+          whileInView={{ opacity: 1, x: 0 }}
+          viewport={{ once: true }}
           transition={{ duration: 0.6, delay: 0.2 }}
         >
           {bioParagraphs.map((p, i) => (
@@ -56,12 +58,13 @@ export default function AboutSection() {
         <motion.div
           className="flex-1"
           initial={{ opacity: 0, x: 30 }}
-          animate={{ opacity: 1, x: 0 }}
+          whileInView={{ opacity: 1, x: 0 }}
+          viewport={{ once: true }}
           transition={{ duration: 0.6, delay: 0.3 }}
         >
-          <div className="shadow-[5px_5px_5px_var(--color-card-shadow)] rounded-[7px] border border-border p-5">
-            <div className="rounded-t-[7px] bg-primary px-3 py-2.5">
-              <span className="text-sm font-medium text-white">{t("contactTitle")}</span>
+          <div className="rounded-xl border border-border p-5 shadow-[var(--shadow-card)]">
+            <div className="rounded-lg bg-accent px-4 py-2.5">
+              <span className="text-sm font-semibold text-primary">{t("contactTitle")}</span>
             </div>
             <div className="mt-4 space-y-4">
               {contactItems.map((item) => {
