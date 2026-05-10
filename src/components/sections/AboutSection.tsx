@@ -32,10 +32,12 @@ export default function AboutSection() {
         viewport={{ once: true }}
         transition={{ duration: 0.6 }}
       >
-        <h2 className="heading-display font-heading text-[48px] font-bold leading-tight tracking-[-1.5px] text-text">
-          {t("title")}
-        </h2>
-        <p className="mt-2 text-lg font-semibold text-primary">{t("eyebrow")}</p>
+        <div className="text-center">
+          <h2 className="heading-display font-heading text-[48px] font-bold leading-tight tracking-[-1.5px] text-text">
+            {t("title")}
+          </h2>
+          <p className="mt-2 text-lg font-semibold text-primary">{t("eyebrow")}</p>
+        </div>
       </motion.div>
 
       <div className="mt-10 flex flex-col gap-10 md:flex-row">

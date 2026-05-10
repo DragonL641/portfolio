@@ -37,7 +37,7 @@ export default function FooterSection() {
           className="inline-flex items-center gap-1.5 text-sm font-medium text-text-light transition-colors hover:text-primary"
         >
           <ArrowUp size={14} />
-          Back to Top
+          {t("footer.backToTop")}
         </button>
 
         {/* Copyright */}

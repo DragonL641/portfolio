@@ -76,7 +76,7 @@ export default function SkillsSection() {
         viewport={{ once: true }}
         transition={{ duration: 0.6, delay: 0.2 }}
       >
-        <p className="mb-4 text-lg font-semibold text-primary">+ {t("languagesTitle")}</p>
+        <p className="mb-4 font-heading text-[26px] font-bold tracking-[-0.625px] text-text-light">{t("languagesTitle")}</p>
         <div className="flex flex-wrap gap-4">
           {languages.map((lang, i) => (
             <div key={i} className="flex items-center gap-2 rounded border border-border px-4 py-2">
@@ -95,7 +95,7 @@ export default function SkillsSection() {
         viewport={{ once: true }}
         transition={{ duration: 0.6, delay: 0.3 }}
       >
-        <p className="mb-4 text-lg font-semibold text-primary">+ {languageScores.title}</p>
+        <p className="mb-4 font-heading text-[26px] font-bold tracking-[-0.625px] text-text-light">{languageScores.title}</p>
         <div className="flex flex-wrap gap-3">
           {languageScores.items.map((item, i) => (
             <div

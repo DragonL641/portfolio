@@ -29,7 +29,7 @@ export default function Hero() {
         >
           <Image
             src="/portfolio/images/hero.png"
-            alt="Profile"
+            alt="Liu Ziyi"
             width={400}
             height={400}
             className="h-auto w-full max-w-[400px] rounded-lg object-cover"
@@ -38,17 +38,15 @@ export default function Hero() {
 
         {/* Right: Text */}
         <div className="flex-1 text-center md:text-left">
-          <span className="text-xl font-medium text-text-light md:text-2xl">
+          <p className="text-xl font-medium text-text-light md:text-2xl">
             {t("hero.greeting")}
-          </span>
-          <br />
-          <span
-            className="font-signature text-[40px] leading-none text-text tracking-[-0.03em] md:text-[64px]"
+          </p>
+          <h1
+            className="font-signature text-[40px] text-text tracking-[-0.03em] md:text-[64px]"
             style={{ lineHeight: 1.1 }}
           >
             {t("hero.name")}
-          </span>
-          <br />
+          </h1>
           <p className="heading-display mt-3 text-xl font-semibold leading-tight tracking-[-0.5px] text-text md:text-[32px] md:leading-[1.2]">
             {t("hero.subtitle")}
           </p>

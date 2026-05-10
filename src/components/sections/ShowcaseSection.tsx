@@ -44,7 +44,7 @@ export default function ShowcaseSection() {
           >
             {/* Image side */}
             <div className="flex flex-1 items-center justify-center">
-              <div className="flex h-[200px] w-[260px] items-center justify-center rounded-2xl border border-border bg-gradient-to-br from-accent to-background-alt shadow-[var(--shadow-card)]">
+              <div className="flex h-[180px] w-full items-center justify-center rounded-2xl border border-border bg-gradient-to-br from-accent to-background-alt shadow-[var(--shadow-card)] md:h-[200px] md:w-[260px]">
                 <IconComp size={56} className="text-primary" strokeWidth={1.5} />
               </div>
             </div>

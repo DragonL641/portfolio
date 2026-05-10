@@ -32,7 +32,7 @@
     "contactTitle": "Get in Touch"
   },
   "showcase": {
-    "title": "What I Do?",
+    "title": "Beyond Code",
     "items": [
       {
         "title": "Hiking & Trekking",
@@ -168,7 +168,8 @@
     { "name": "Email", "url": "mailto:zachary.liu.ziyi@outlook.com", "icon": "lucide:mail" }
   ],
   "footer": {
-    "copyright": "© 2024 Liu Ziyi. All rights reserved."
+    "copyright": "© 2024-2026 Liu Ziyi. All rights reserved.",
+    "backToTop": "Back to Top"
   },
   "languageSwitcher": {
     "zh": "中文",

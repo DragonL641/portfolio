@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { useTranslations } from "next-intl";
+import { AnimatePresence, motion } from "motion/react";
 import LanguageSwitcher from "@/components/layout/LanguageSwitcher";
 
 type TabKey = "home" | "education" | "experience" | "projects" | "skills";
@@ -53,6 +54,7 @@ export default function TabNav({ tabs, activeTab, onTabChange }: TabNavProps) {
           onClick={() => setMenuOpen(!menuOpen)}
           aria-label="Toggle menu"
           aria-expanded={menuOpen}
+          aria-controls="mobile-menu"
         >
           <span
             className="relative block h-[2px] w-[18px] transition-all duration-300"
@@ -79,27 +81,38 @@ export default function TabNav({ tabs, activeTab, onTabChange }: TabNavProps) {
       </div>
 
       {/* Mobile menu */}
-      {menuOpen && (
-        <div className="border-t border-border bg-background px-6 py-2 md:hidden">
-          {tabs.map((tab) => (
-            <button
-              key={tab.key}
-              onClick={() => {
-                onTabChange(tab.key);
-                setMenuOpen(false);
-              }}
-              className={`block w-full py-4 text-left font-heading text-[15px] font-semibold ${
-                activeTab === tab.key ? "text-primary" : "text-text-light"
-              }`}
-            >
-              {tab.label}
-            </button>
-          ))}
-          <div className="border-t border-border py-4">
-            <LanguageSwitcher />
-          </div>
-        </div>
-      )}
+      <AnimatePresence>
+        {menuOpen && (
+          <motion.div
+            id="mobile-menu"
+            className="border-t border-border bg-background px-6 py-2 md:hidden"
+            role="menu"
+            initial={{ opacity: 0, height: 0 }}
+            animate={{ opacity: 1, height: "auto" }}
+            exit={{ opacity: 0, height: 0 }}
+            transition={{ duration: 0.2 }}
+          >
+            {tabs.map((tab) => (
+              <button
+                key={tab.key}
+                role="menuitem"
+                onClick={() => {
+                  onTabChange(tab.key);
+                  setMenuOpen(false);
+                }}
+                className={`block w-full py-4 text-left font-heading text-[15px] font-semibold ${
+                  activeTab === tab.key ? "text-primary" : "text-text-light"
+                }`}
+              >
+                {tab.label}
+              </button>
+            ))}
+            <div className="border-t border-border py-4">
+              <LanguageSwitcher />
+            </div>
+          </motion.div>
+        )}
+      </AnimatePresence>
     </nav>
   );
 }

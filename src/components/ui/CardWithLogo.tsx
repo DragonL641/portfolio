@@ -48,9 +48,9 @@ export default function CardWithLogo({
     >
       {/* Circular logo */}
       <div
-        className="shadow-[var(--shadow-card)] h-auto w-[200px] flex-shrink-0 overflow-hidden rounded-full border border-border p-2.5"
+        className="shadow-[var(--shadow-card)] h-auto w-[140px] flex-shrink-0 overflow-hidden rounded-full border border-border p-2.5 md:w-[200px]"
       >
-        <div className="flex h-[180px] w-full items-center justify-center rounded-full bg-primary/5">
+        <div className="flex h-[120px] w-full items-center justify-center rounded-full bg-primary/5 md:h-[180px]">
           {logoImage && !imgError ? (
             <Image
               src={logoImage}
@@ -75,9 +75,9 @@ export default function CardWithLogo({
       >
         {/* Header bar */}
         <div
-          className="flex items-start justify-between rounded-t-xl bg-primary/5 px-4 py-3"
+          className="flex items-start justify-between gap-3 rounded-t-xl bg-primary/5 px-4 py-3"
         >
-          <div className="w-[80%]">
+          <div className="min-w-0 flex-1">
             <p className="heading-display font-heading text-[22px] font-bold tracking-[-0.25px]">{title}</p>
             {subtitle && (
               <p className="mt-1.5 font-heading text-base font-medium text-primary">
@@ -85,8 +85,8 @@ export default function CardWithLogo({
               </p>
             )}
           </div>
-          <div className="w-[20%]">
-            <p className="text-right font-heading text-sm text-text-light">
+          <div className="flex-shrink-0">
+            <p className="font-heading text-sm text-text-light">
               {period}
             </p>
           </div>

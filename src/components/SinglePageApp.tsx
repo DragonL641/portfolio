@@ -61,13 +61,21 @@ export default function SinglePageApp() {
                 <ExperienceSection />
               </div>
             )}
-            {activeTab === "skills" && <SkillsSection />}
+            {activeTab === "skills" && (
+              <div className="bg-background-alt">
+                <SkillsSection />
+              </div>
+            )}
             {activeTab === "projects" && (
               <div className="bg-background-alt">
                 <ProjectsSection />
               </div>
             )}
-            {activeTab === "education" && <EducationSection />}
+            {activeTab === "education" && (
+              <div className="bg-background-alt">
+                <EducationSection />
+              </div>
+            )}
           </motion.div>
         </AnimatePresence>
       </div>

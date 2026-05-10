@@ -18,7 +18,7 @@ export default function ProjectCard({
   description,
   tags,
   link,
-  linkLabel = "查看项目",
+  linkLabel = "View Project",
   animationDelay = 0,
   animationDirection = "left",
 }: ProjectCardProps) {

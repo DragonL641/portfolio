@@ -20,11 +20,13 @@ export default function LanguageSwitcher() {
         <button
           key={loc}
           onClick={() => switchLocale(loc)}
-          className={`flex h-7 w-9 items-center justify-center rounded-xl text-xs font-semibold transition-colors ${
+          className={`flex h-9 w-11 items-center justify-center rounded-xl text-xs font-semibold transition-colors ${
             locale === loc
               ? "bg-primary text-text-inverse"
               : "text-text-light hover:text-text"
           }`}
+          aria-label={loc === "zh-CN" ? "Switch to Chinese" : "Switch to English"}
+          aria-current={locale === loc ? "true" : undefined}
         >
           {t(loc === "zh-CN" ? "zh" : "en")}
         </button>

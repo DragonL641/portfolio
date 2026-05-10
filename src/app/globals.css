@@ -13,15 +13,10 @@
   --color-primary-dark: #213183;
   --color-primary-light: #62aef0;
   --color-accent: #f2f9ff;
-  --color-accent-dim: #0075de;
-  --color-highlight: #f2f9ff;
   --color-border: rgba(0, 0, 0, 0.1);
   --color-border-subtle: rgba(0, 0, 0, 0.06);
-  --color-surface-primary: #ffffff;
   --color-surface-inverse: #31302e;
   --color-gray: #a39e98;
-  --color-gray-dark: #615d59;
-  --color-card-shadow: rgba(0, 0, 0, 0.04);
 
   --font-heading: "Inter", "Noto Sans SC", "Noto Sans KR", sans-serif;
   --font-body: "Inter", "Noto Sans SC", "Noto Sans KR", sans-serif;
@@ -135,5 +130,12 @@ body {
 
   .heading-display {
     font-feature-settings: "lnum", "locl";
+  }
+
+  /* Global focus-visible ring for keyboard navigation */
+  :where(button, a, [role="tab"], [role="link"]):focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 2px;
+    border-radius: 4px;
   }
 }
