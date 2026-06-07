@@ -35,6 +35,7 @@ export default function Hero() {
             alt="Liu Ziyi"
             width={400}
             height={400}
+            priority
             className="h-auto w-full max-w-[400px] rounded-lg object-cover"
           />
         </motion.div>

@@ -30,11 +30,12 @@ Static personal resume/portfolio site built with Next.js 16 (App Router), static
 - `src/components/sections/` — `Hero`, `TabNav`, `AboutSection`, `ShowcaseSection`, `ExperienceSection`, `SkillsSection`, `ProjectsSection`, `EducationSection`, `FooterSection`
 - `src/components/ui/` — Reusable UI cards (`CardWithLogo`, `ProjectCard`)
 - `src/components/layout/LanguageSwitcher.tsx` — Pill-style locale toggle
+- `src/components/LangUpdater.tsx` — Syncs `document.documentElement.lang` with current locale via `useEffect`
 - `src/components/Providers.tsx` — Client wrapper placeholder (currently a pass-through, ready for future providers)
 
 ### Content Layer
 
-All content (bio, experience entries, skills, projects, education, social links) is embedded directly in the i18n message JSON files (`src/messages/zh-CN.json`, `src/messages/en.json`) using structured keys. There is no separate data layer or `src/data/` directory. Components access content via `t()` for strings and `t.raw()` for structured data arrays.
+All content (bio, experience entries, skills, projects, education, social links) is embedded directly in the i18n message JSON files (`src/messages/zh-CN.json`, `src/messages/en.json`) using structured keys. Components access content via `t()` for strings and `t.raw()` for structured data arrays.
 
 ### Styling
 
@@ -45,7 +46,7 @@ All content (bio, experience entries, skills, projects, education, social links)
 - Notion-style shadows: `var(--shadow-card)` (4-layer) and `var(--shadow-deep)` (5-layer)
 - Fonts loaded via `next/font`: Inter (body/heading/caption), Caveat (signature/cursive), Noto Sans SC/KR (CJK fallback)
 - Images unoptimized in `next.config.ts` for static export compatibility
-- `framer-motion` used for section entry animations (fade-in, slide-up, alternating x-axis)
+- `motion` (v12, formerly framer-motion) used for section entry animations (fade-in, slide-up, alternating x-axis)
 - `lucide-react` for UI icons + `@iconify/react` for brand logos
 
 ### Key Conventions
@@ -53,3 +54,7 @@ All content (bio, experience entries, skills, projects, education, social links)
 - Path alias `@/*` maps to `src/*`
 - Translation keys use dot notation matching JSON structure (e.g., `hero.greeting.text`)
 - ESLint uses flat config format (`eslint.config.mjs`) with Next.js core-web-vitals + TypeScript presets
+
+## Deployment
+
+Push to `main` triggers GitHub Actions (`.github/workflows/deploy.yml`): lint → build → deploy to GitHub Pages. No manual deployment steps needed.
