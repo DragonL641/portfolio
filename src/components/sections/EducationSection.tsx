@@ -1,3 +1,4 @@
+// 教育经历区块 — 复用 CardWithLogo 组件展示学位信息
 "use client";
 
 import { useTranslations } from "next-intl";
@@ -41,6 +42,7 @@ export default function EducationSection() {
             subtitle={degree.major}
             period={degree.period}
             descriptions={[degree.courses]}
+            // 可选 Props 模式：有值时传入，否则传 undefined（组件内部判断不渲染）
             badgeNode={degree.honor ? <Award size={14} /> : undefined}
             badge={degree.honor ? { icon: "lucide:award", text: degree.honor } : undefined}
             animationDelay={i * 0.15}

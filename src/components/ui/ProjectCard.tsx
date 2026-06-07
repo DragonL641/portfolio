@@ -1,3 +1,4 @@
+// 项目卡片组件 — 展示项目名称、标签、描述和链接
 "use client";
 
 import { motion } from "motion/react";
@@ -24,8 +25,10 @@ export default function ProjectCard({
 }: ProjectCardProps) {
   const offsetX = animationDirection === "left" ? -30 : 30;
 
+  // 动态标签模式：有链接时用 <a>（可点击），否则用 <div>（纯展示）
   const Wrapper = (link && link !== "#") ? "a" : "div";
   const wrapperProps = (link && link !== "#")
+    // as const 将字符串字面量类型收窄（"a" 不会变成 string）
     ? { href: link, target: "_blank" as const, rel: "noopener noreferrer" }
     : {};
 

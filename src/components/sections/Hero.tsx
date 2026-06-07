@@ -1,15 +1,18 @@
+// Hero 首屏 — 个人照片、姓名、社交链接、简历下载按钮
 "use client";
 
 import { useTranslations } from "next-intl";
 import { motion } from "motion/react";
-import { Icon } from "@iconify/react";
-import { Download } from "lucide-react";
+import { Icon } from "@iconify/react"; // Iconify：按需加载图标（支持 FontAwesome、Material Design 等图标集）
+import { Download } from "lucide-react"; // Lucide：轻量 SVG 图标库，类似 Feather Icons
 import Image from "next/image";
 import { buttonVariants } from "@/components/ui/button";
 
 export default function Hero() {
   const t = useTranslations();
 
+  // t.raw() 返回原始 JSON 数据（数组/对象），不经过翻译处理
+  // t() 返回翻译后的字符串
   const socialLinks = t.raw("socialLinks") as { name: string; url: string; icon: string }[];
 
   return (
@@ -73,6 +76,8 @@ export default function Hero() {
             <a
               href={t("hero.resumeLink")}
               download
+              // buttonVariants() 是 CVA 样式工厂，返回按钮的 class 字符串，可附加自定义 className
+              // 这样 <a> 标签也能拥有按钮的外观，无需用 <Button> 组件包裹
               className={buttonVariants({ className: "flex items-center gap-2" })}
             >
               <Download size={16} />

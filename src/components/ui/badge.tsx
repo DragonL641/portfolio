@@ -1,9 +1,13 @@
+// Badge 标签组件 — shadcn/ui 组件，基于 base-ui 原语
+// cva (Class Variance Authority) 是样式变体工厂：定义基础样式 + 多个变体
+// 类似 Java 的工厂模式：badgeVariants({ variant: "secondary" }) 返回对应的 class 字符串
 import { mergeProps } from "@base-ui/react/merge-props"
-import { useRender } from "@base-ui/react/use-render"
+import { useRender } from "@base-ui/react/use-render" // base-ui 渲染原语，处理组件的多态渲染
 import { cva, type VariantProps } from "class-variance-authority"
 
 import { cn } from "@/lib/utils"
 
+// cva(baseStyles, { variants, defaultVariants }) — 第一个参数是基础样式，第二个定义变体
 const badgeVariants = cva(
   "group/badge inline-flex h-5 w-fit shrink-0 items-center justify-center gap-1 overflow-hidden rounded-4xl border border-transparent px-2 py-0.5 text-xs font-medium whitespace-nowrap transition-all focus-visible:border-ring focus-visible:ring-[3px] focus-visible:ring-ring/50 has-data-[icon=inline-end]:pr-1.5 has-data-[icon=inline-start]:pl-1.5 aria-invalid:border-destructive aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 [&>svg]:pointer-events-none [&>svg]:size-3!",
   {

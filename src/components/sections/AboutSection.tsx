@@ -1,9 +1,12 @@
+// 关于我区块 — 个人简介 + 联系方式卡片
 "use client";
 
 import { useTranslations } from "next-intl";
 import { motion } from "motion/react";
 import { Mail, Phone, MapPin } from "lucide-react";
 
+// Record<string, T> 是 TypeScript 的索引签名类型，类似 Map<String, Class<...>>
+// 把图标标识符映射到实际的 React 组件
 const contactIconMap: Record<string, React.ComponentType<{ size?: number; className?: string }>> = {
   "lucide:mail": Mail,
   "lucide:phone": Phone,
@@ -11,7 +14,9 @@ const contactIconMap: Record<string, React.ComponentType<{ size?: number; classN
 };
 
 export default function AboutSection() {
+  // useTranslations("about") 指定命名空间，后续 t("title") 对应 about.title
   const t = useTranslations("about");
+  // t.raw() 取原始 JSON 数据，as 是类型断言（类似 Java 的强转）
   const bioParagraphs = t.raw("bioParagraphs") as string[];
   const contact = t.raw("contact") as {
     email: { label: string; value: string };
@@ -26,6 +31,8 @@ export default function AboutSection() {
 
   return (
     <div className="mx-auto max-w-[1200px] px-6 py-16 md:py-20">
+      {/* whileInView：元素进入视口时触发动画（类似 Intersection Observer API） */}
+      {/* viewport={{ once: true }}：只触发一次，避免反复动画 */}
       <motion.div
         initial={{ opacity: 0, y: 30 }}
         whileInView={{ opacity: 1, y: 0 }}

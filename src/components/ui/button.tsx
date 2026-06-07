@@ -1,3 +1,6 @@
+// Button 按钮组件 — shadcn/ui 组件，基于 base-ui Button 原语
+// 与 Badge 类似的 CVA 变体模式，额外支持 size（尺寸）变体
+// buttonVariants 导出供外部使用（如 Hero.tsx 中给 <a> 标签应用按钮样式）
 import { Button as ButtonPrimitive } from "@base-ui/react/button"
 import { cva, type VariantProps } from "class-variance-authority"
 

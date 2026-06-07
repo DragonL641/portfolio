@@ -1,3 +1,4 @@
+// 页脚 — 社交链接、回到顶部按钮、版权信息
 "use client";
 
 import { useTranslations } from "next-intl";
@@ -8,6 +9,8 @@ export default function FooterSection() {
   const t = useTranslations();
   const socialLinks = t.raw("socialLinks") as { name: string; url: string; icon: string }[];
 
+  // window.scrollTo 是浏览器原生 API，不是 React 的
+  // React 中可以直接调用浏览器 API，但要确保在客户端组件中（"use client"）
   const scrollToTop = () => {
     window.scrollTo({ top: 0, behavior: "smooth" });
   };
@@ -21,7 +24,8 @@ export default function FooterSection() {
             <a
               key={link.name}
               href={link.url}
-              target="_blank"
+                  target="_blank"
+              // rel="noopener noreferrer" 防止新页面通过 window.opener 访问原页面（安全防护）
               rel="noopener noreferrer"
               aria-label={link.name}
               className="flex h-9 w-9 items-center justify-center rounded-full border border-border text-text-light transition-colors hover:border-primary hover:text-primary"

@@ -1,3 +1,5 @@
+// 带 Logo 的卡片组件 — 可复用于工作经历、教育经历等场景
+// 支持三种 Logo 来源：图片 URL（logoImage）、ReactNode（logoReactNode）、图标名（logoIcon）
 "use client";
 
 import { motion } from "motion/react";
@@ -6,6 +8,8 @@ import Image from "next/image";
 import { useState } from "react";
 import type { ReactNode } from "react";
 
+// Props 接口：? 表示可选属性（调用时可传可不传，有默认值或 undefined）
+// ReactNode 类型可以接收任何可渲染的内容（字符串、JSX、组件等）
 interface CardWithLogoProps {
   logoIcon?: string;
   logoImage?: string;
@@ -32,10 +36,12 @@ export default function CardWithLogo({
   badge,
   badgeNode,
   link,
-  animationDelay = 0,
+  animationDelay = 0, // 默认值语法：解构时赋值
   animationDirection = "left",
 }: CardWithLogoProps) {
+  // 根据动画方向计算水平偏移量
   const offsetX = animationDirection === "left" ? -30 : 30;
+  // 图片加载失败时回退到图标，用 useState 记录错误状态
   const [imgError, setImgError] = useState(false);
 
   return (
@@ -51,6 +57,7 @@ export default function CardWithLogo({
         className="shadow-[var(--shadow-card)] h-auto w-[140px] flex-shrink-0 overflow-hidden rounded-full border border-border p-2.5 md:w-[200px]"
       >
         <div className="flex h-[120px] w-full items-center justify-center rounded-full bg-primary/5 md:h-[180px]">
+          {/* Logo 优先级：图片 > ReactNode > 图标名 */}
           {logoImage && !imgError ? (
             <Image
               src={logoImage}
@@ -101,6 +108,8 @@ export default function CardWithLogo({
           ))}
           {(badge || badgeNode) && (
             <p className="mt-2 flex items-center gap-1 text-sm font-medium text-primary">
+              {/* ?? 是空值合并运算符：badgeNode 为 null/undefined 时才用后面的表达式 */}
+              {/* badge! 中的 ! 是非空断言（告诉 TS 这里一定有值） */}
               {badgeNode ?? <Icon icon={badge!.icon} width={14} />}
               {badge?.text}
             </p>

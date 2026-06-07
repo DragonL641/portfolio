@@ -1,3 +1,5 @@
+// 项目区块 — 数据驱动渲染：JSON 数组 → 组件列表
+// 典型的 Section 组件结构：标题动画 → .map() 渲染列表
 "use client";
 
 import { useTranslations } from "next-intl";
@@ -6,6 +8,7 @@ import ProjectCard from "@/components/ui/ProjectCard";
 
 export default function ProjectsSection() {
   const t = useTranslations("projects");
+  // link? 中的 ? 表示可选字段（类似 Java 的 Optional<String>）
   const items = t.raw("items") as {
     title: string;
     description: string;

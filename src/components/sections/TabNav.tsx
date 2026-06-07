@@ -1,3 +1,4 @@
+// Tab 导航栏 — 包含桌面端标签页、移动端汉堡菜单、语言切换器
 "use client";
 
 import { useState } from "react";
@@ -7,10 +8,12 @@ import LanguageSwitcher from "@/components/layout/LanguageSwitcher";
 
 type TabKey = "home" | "education" | "experience" | "projects" | "skills";
 
+// interface 定义组件的 Props 类型（类似 Java 的方法签名）
+// 父组件 SinglePageApp 通过这些属性传递数据和回调
 interface TabNavProps {
-  tabs: { key: TabKey; label: string }[];
-  activeTab: TabKey;
-  onTabChange: (tab: TabKey) => void;
+  tabs: { key: TabKey; label: string }[]; // 标签列表
+  activeTab: TabKey;                       // 当前激活的标签（父组件控制）
+  onTabChange: (tab: TabKey) => void;      // 标签切换回调（通知父组件更新状态）
 }
 
 export default function TabNav({ tabs, activeTab, onTabChange }: TabNavProps) {
@@ -18,9 +21,11 @@ export default function TabNav({ tabs, activeTab, onTabChange }: TabNavProps) {
   const [menuOpen, setMenuOpen] = useState(false);
 
   return (
+    // sticky 导航栏，滚动时固定在顶部
+    // role 和 aria-* 是无障碍（a11y）属性，帮助屏幕阅读器理解页面结构
     <nav className="sticky top-0 z-50 border-b border-border bg-background/95 backdrop-blur-sm" role="navigation">
       <div className="mx-auto flex max-w-[1200px] items-center justify-between px-6 py-4">
-        {/* Logo - signature style */}
+        {/* Logo 点击回到首页 */}
         <button
           onClick={() => onTabChange("home")}
           className="font-signature text-2xl font-bold text-primary no-underline"
@@ -28,7 +33,8 @@ export default function TabNav({ tabs, activeTab, onTabChange }: TabNavProps) {
           {t("hero.name")}
         </button>
 
-        {/* Right side: tabs + language switcher */}
+        {/* 桌面端：标签页 + 语言切换 */}
+        {/* md:flex 表示屏幕宽度 >= 768px 时显示，hidden 表示默认隐藏 */}
         <div className="hidden items-center gap-0 md:flex" role="tablist">
           {tabs.map((tab) => (
             <button
@@ -48,7 +54,8 @@ export default function TabNav({ tabs, activeTab, onTabChange }: TabNavProps) {
           <LanguageSwitcher />
         </div>
 
-        {/* Mobile: hamburger */}
+        {/* 移动端：汉堡菜单按钮（纯 CSS 动画实现 × 变换） */}
+        {/* md:hidden 表示屏幕宽度 >= 768px 时隐藏 */}
         <button
           className="flex cursor-pointer items-center justify-center p-4 md:hidden"
           onClick={() => setMenuOpen(!menuOpen)}

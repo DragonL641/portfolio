@@ -1,5 +1,4 @@
 .idea/
-masterPortfolio/
 .DS_Store
 .env*
 *.tsbuildinfo
@@ -13,3 +12,4 @@ public/resume.zip
 /docs/superpowers/
 /.qoder/
 /docs/interview-qa.md
+/docs/wiki/

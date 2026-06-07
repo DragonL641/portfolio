@@ -1,3 +1,4 @@
+// 工作经历区块 — 按实习/全职分组，使用 CardWithLogo 卡片展示
 "use client";
 
 import { useTranslations } from "next-intl";
@@ -7,6 +8,7 @@ import CardWithLogo from "@/components/ui/CardWithLogo";
 
 export default function ExperienceSection() {
   const t = useTranslations("experience");
+  // 嵌套数据结构：sections → items，类型断言确保数据结构正确
   const sections = t.raw("sections") as {
     title: string;
     items: {
@@ -42,6 +44,8 @@ export default function ExperienceSection() {
 
           <div className="space-y-8">
             {section.items.map((item, i) => (
+              // CardWithLogo 是可复用的卡片组件，通过 Props 控制内容
+              // logoReactNode 直接传 JSX 组件作为 props（ReactNode 类型）
               <CardWithLogo
                 key={i}
                 logoReactNode={<Building2 size={48} className="text-primary" />}

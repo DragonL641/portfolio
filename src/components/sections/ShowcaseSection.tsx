@@ -1,3 +1,4 @@
+// 兴趣展示区块 — 左右交替布局展示个人兴趣/特长
 "use client";
 
 import { useTranslations } from "next-intl";
@@ -5,6 +6,7 @@ import { motion } from "motion/react";
 import { Badge } from "@/components/ui/badge";
 import { Mountain, Camera, Code2, Plane } from "lucide-react";
 
+// 图标数组，通过取模 i % length 循环分配给每个 item
 const sectionIcons = [Mountain, Camera, Code2, Plane];
 
 export default function ShowcaseSection() {
@@ -29,6 +31,8 @@ export default function ShowcaseSection() {
         </h2>
       </motion.div>
 
+      {/* .map() 遍历数组并为每个元素返回 JSX（类似 Java Stream + map） */}
+      {/* i % 2 === 1 实现奇偶交替布局：奇数行图片在右、偶数行图片在左 */}
       {items.map((item, i) => {
         const IconComp = sectionIcons[i % sectionIcons.length];
         return (
@@ -52,6 +56,7 @@ export default function ShowcaseSection() {
             {/* Text side */}
             <div className="flex-1">
               <h3 className="heading-display text-[22px] font-bold tracking-[-0.25px] text-text">{item.title}</h3>
+              {/* Badge 是带变体的标签组件，variant="secondary" 指定样式变体 */}
               <div className="mt-3 flex flex-wrap gap-2">
                 {item.tags.map((tag) => (
                   <Badge key={tag} variant="secondary">

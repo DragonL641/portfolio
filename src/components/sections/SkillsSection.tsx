@@ -1,8 +1,9 @@
+// 技能区块 — 技术技能（前端/后端/工具）+ 语言能力 + 语言成绩
 "use client";
 
 import { useTranslations } from "next-intl";
 import { motion } from "motion/react";
-import { Icon } from "@iconify/react";
+import { Icon } from "@iconify/react"; // @iconify/react 按需加载品牌/技术图标
 import { Monitor, Server, Wrench } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 
@@ -32,6 +33,7 @@ export default function SkillsSection() {
       </motion.div>
 
       {/* Skill sections - alternating layout */}
+      {/* ci % 2 === 1 用 md:order-2 实现图标和文字的交替左右排列 */}
       {techSkills.map((category, ci) => (
         <motion.div
           key={ci}
@@ -55,6 +57,7 @@ export default function SkillsSection() {
             <p className="heading-display font-heading text-[26px] font-bold tracking-[-0.625px]">{category.title}</p>
             <div className="mt-3 flex flex-wrap gap-2">
               {category.items.map((skill, si) => (
+                // hover:border-primary 鼠标悬停时边框变为主题色（Tailwind 的 hover: 前缀）
                 <span
                   key={si}
                   className="inline-flex items-center gap-1.5 rounded border border-border px-3 py-1.5 text-sm transition-colors hover:border-primary hover:text-primary"
